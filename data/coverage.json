@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T04:49:08.161Z",
+  "checkedAt": "2026-11-29T13:58:09.355Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -553,11 +553,11 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 108654
+          "bytes": 108584
         }
       ],
       "stopReason": "single-page",
-      "listed": 88,
+      "listed": 90,
       "selected": 23,
       "listErrors": [],
       "failures": [],
@@ -2935,7 +2935,7 @@
     },
     {
       "sourceId": "sd-fgw",
-      "error": "fetch failed",
+      "error": "Connect Timeout Error (attempted address: fgw.shandong.gov.cn:80, timeout: 10000ms)",
       "pages": []
     },
     {
