@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T05:23:20.366Z",
+  "checkedAt": "2026-12-01T05:23:54.153Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 87403
+          "bytes": 87317
         }
       ],
       "stopReason": "single-page",
@@ -553,11 +553,11 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 108874
+          "bytes": 109176
         }
       ],
       "stopReason": "single-page",
-      "listed": 84,
+      "listed": 83,
       "selected": 23,
       "listErrors": [],
       "failures": [],
@@ -2324,11 +2324,11 @@
         },
         {
           "url": "https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json",
-          "bytes": 268618
+          "bytes": 268796
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 1117,
+      "listed": 1118,
       "selected": 2,
       "listErrors": [],
       "failures": [],
@@ -2552,7 +2552,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/col/col59960/index.html",
-          "bytes": 23219
+          "bytes": 23175
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59960&unitid=745545&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
