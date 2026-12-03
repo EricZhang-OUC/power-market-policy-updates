@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:54:46.802Z",
+  "updatedAt": "2026-12-03T17:05:01.442Z",
   "historyStart": "2026-01-01",
   "accounts": [
     {
@@ -17,9 +17,9 @@
       "url": "https://shoudian.bjx.com.cn/",
       "kind": "bjx",
       "status": "ok",
-      "checkedAt": "2026-12-02T12:54:43.826Z",
-      "lastSuccessAt": "2026-12-02T12:54:43.826Z",
-      "recordCount": 80,
+      "checkedAt": "2026-12-03T17:04:59.131Z",
+      "lastSuccessAt": "2026-12-03T17:04:59.131Z",
+      "recordCount": 74,
       "detailErrors": 0
     },
     {
@@ -34,13 +34,448 @@
         "https://news.bjx.com.cn/rankinglist/dianli/"
       ],
       "status": "ok",
-      "checkedAt": "2026-12-02T12:54:45.206Z",
-      "lastSuccessAt": "2026-12-02T12:54:45.206Z",
-      "recordCount": 9,
+      "checkedAt": "2026-12-03T17:05:00.219Z",
+      "lastSuccessAt": "2026-12-03T17:05:00.219Z",
+      "recordCount": 17,
       "detailErrors": 0
     }
   ],
   "rows": [
+    {
+      "title": "安徽电力市场2027年年度交易风险提示",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522720.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "dee7562e4bd7324f",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "2026年11月上海电力市场售电公司注册情况公布",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522700.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "403327db414432d4",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "西藏电力市场应急处置预案 （征求意见稿）：设置突发事件总体应急预案1个、专项预案6个",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522698.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "405a472a6339a4df",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "内蒙古绿证交易平台注册主体与成交量创历史新高",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522696.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "094767b365577c00",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "一图读懂 | 广东电力市场2027年度批发交易攻略",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522674.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "e19ffc5f504542d3",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "《虚拟电厂参与电力市场交易工作指引》深度研判",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522672.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "051b48461735fa00",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "观察 | 广东电价下限打开 引导交易阳光透明回归场内",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522670.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "dcadff01b1739d16",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "辽宁省推动多用户绿电直连建设实施方案：申请新增新能源项目实施绿电直连的新能源要符合“规模化发展”要求",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522630.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "52731862c31f1973",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "广东电力中长期市场实施细则（2027年V1.0版）发布",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522653.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "cef6339b47a89592",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "西藏自治区电力市场结算管理实施细则（征求意见稿）发布",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522655.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "a1d479dd527b9fc4",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "广东电力市场规范开展2027年度交易提示：高度关注规则变化",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522620.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "fada60edc89d76ba",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "广东电力市场2027年度批发交易通知：开展时间12月3日至12月25日",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522667.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "48770b9037149a38",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "鲸能云虚拟电厂落地安徽 | 光储充资源在手 如何接住3000万千瓦增量空间？",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522707.shtml",
+      "agency": "北极星电力市场网",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "22166bb18c69be47",
+      "sourceId": "bjx",
+      "firstSeenAt": "2026-12-03T17:04:59.131Z",
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
+    },
+    {
+      "title": "《四川省新型储能项目建设三年行动方案（2026—2028年）》政策解读",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522635.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "8fe16b293cca3817",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "北京：加快推进钠离子电池、固态电池制造落地 开展高安全储能技术示范应用",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522627.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "882613a83cb53b8d",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "西藏明确独立储能容量电价190元/千瓦·年",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522695.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "8b55760111043371",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "订单超5亿！从濒临退市到跨界储能、一个季度逆袭？",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522618.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "407b7941ff8c9390",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "磷酸铁锂+半固态配置，中国能建内蒙古首座投资型独立储能电站并网！",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522619.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "08197fd1bdbc98c5",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "中国能建首个省域新能源集控中心在新疆投运！",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522609.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "e55e97b304258c04",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "2.8GW/11.2GWh！远景/中节能等入选河北独立储能项目优选！",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522613.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "24228e1f355e6c92",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "大电芯“换挡”，谁值得被看见？储能电池供应商评选进行中！",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522614.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "009e6a4ee5ed635c",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "海博思创向罗马尼亚两大光储项目发运860MWh储能系统",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522664.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "0724863fc374a15d",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "93家企业！中国电气装备集团2026年储能组部件集采成交结果公示",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522718.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "5f797ded48d4e583",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "湖北武穴2×660MW煤电工程1号机组首次并网",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522694.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "bbcc72118628d711",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "南网储能：拟投资建设贵州水城抽水蓄能电站",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522757.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "068e2850760ba2c3",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "2026年上海市煤电机组升级改造扶持资金公示",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522754.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "a82b4cda03fea72f",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "2026年上海市新型电力系统调节能力拟拨付奖励资金公示",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522753.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "7c3db8ed3cbff15c",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "新疆若羌新能源大基地煤电项目6号机组转入主体施工",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522749.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "460b73da27cce5a1",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
+    {
+      "title": "聚焦 | 煤电的价值重塑",
+      "date": "2026-12-03",
+      "url": "https://news.bjx.com.cn/html/20261203/1522748.shtml",
+      "agency": "北极星电力网 · 电力排行榜",
+      "group": "行业观察",
+      "region": "北极星网站目录",
+      "linkLabel": "查看网站文章 ↗",
+      "detailStatus": "media-index-only",
+      "note": "",
+      "id": "f97240c681c3e65b",
+      "sourceId": "bjx-ranking",
+      "firstSeenAt": "2026-12-03T17:05:00.219Z",
+      "lastCheckedAt": "2026-12-03T17:05:00.219Z"
+    },
     {
       "title": "2027年广西电力市场化交易文件征求意见：对零售用户各时段结算价格设定封顶、托底价格条款",
       "date": "2026-12-02",
@@ -54,10 +489,10 @@
       "id": "5a91acc860b07411",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
-      "title": "贵州开展2027年新能源增量项目机制电价竞价：电量总规模111亿千瓦时",
+      "title": "贵州开展2027年新能源增量项目机制电价竞价",
       "date": "2026-12-02",
       "url": "https://news.bjx.com.cn/html/20261202/1522551.shtml",
       "agency": "北极星电力市场网",
@@ -69,7 +504,7 @@
       "id": "1d7cdfe106af0277",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "陕西公示：1家电力用户市场注销",
@@ -84,7 +519,7 @@
       "id": "a2033f377ff3c74f",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "山东拟执行7家售电公司履约担保！",
@@ -99,7 +534,7 @@
       "id": "fa38c34e11685463",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "一图读懂 | 海南虚拟电厂参与电能量市场交易（注册入市篇）",
@@ -114,7 +549,7 @@
       "id": "599a0dfb2e67f09d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "南方能源监管局协同推动广西电力统一调度机制落地见效",
@@ -129,7 +564,7 @@
       "id": "c3dfad52b4ad58a4",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "一图读懂 | 广东电力零售用户分时电价机制",
@@ -144,7 +579,7 @@
       "id": "e8208f26736590b9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "盘点 | 2027年省级电力交易方案观察",
@@ -159,7 +594,7 @@
       "id": "7ff7b5fb560a898f",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "华北电力大学许传博：虚拟电厂入市有了“说明书” 市场化运营迈出关键一步",
@@ -174,13 +609,13 @@
       "id": "89141afff6cf2ff9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "储能SOC需满足50%及以上！江苏爬坡辅助服务3月启动试运行！",
       "date": "2026-12-02",
       "url": "https://news.bjx.com.cn/html/20261202/1522472.shtml",
-      "agency": "北极星电力网 · 电力排行榜",
+      "agency": "北极星电力市场网",
       "group": "行业观察",
       "region": "北极星网站目录",
       "linkLabel": "查看网站文章 ↗",
@@ -189,13 +624,13 @@
       "id": "e667eb2c1425dbdc",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:45.206Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "两部委：鼓励虚拟电厂报量报价参与现货市场！鼓励建立以市场为主的削峰填谷市场",
       "date": "2026-12-02",
       "url": "https://news.bjx.com.cn/html/20261202/1522468.shtml",
-      "agency": "北极星电力网 · 电力排行榜",
+      "agency": "北极星电力市场网",
       "group": "行业观察",
       "region": "北极星网站目录",
       "linkLabel": "查看网站文章 ↗",
@@ -204,7 +639,7 @@
       "id": "a2ff70c99d7e1a8d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:45.206Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "甘肃：到2030年全省新型储能装机达到20GW！",
@@ -354,7 +789,7 @@
       "id": "57f62796d681599c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "一图读懂 | 浙江电力零售交易常见问题",
@@ -384,7 +819,7 @@
       "id": "7596d11dbaf69179",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "山东公示5家售电公司市场注销",
@@ -414,7 +849,7 @@
       "id": "5fc3c22b9a4e9d2d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "安徽电力调频辅助服务市场费用在发电侧分摊的相关主体清单发布",
@@ -444,7 +879,7 @@
       "id": "882ebc142ee3ffa8",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "广东电力市场零售交易实施细则（2026年版）印发实施！实行峰谷调节过渡性机制",
@@ -489,7 +924,7 @@
       "id": "4f66189d9d4e4bce",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "江苏电力爬坡辅助服务市场实施细则（2026版）：初期市场各机组的报价下限1元/MWh 上限暂定为现货电能量市场出清价格上限",
@@ -549,7 +984,7 @@
       "id": "cd49cbed9dabf21d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "江苏：自2026年12月1日起启动电力爬坡辅助服务市场模拟调电试运行",
@@ -594,7 +1029,7 @@
       "id": "750e3aaa1d0da36c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "贵州省增量新能源项目可持续发展机制竞价实施细则：自发自用余电上网的分布式光伏纳入机制电价竞价主体范围",
@@ -819,7 +1254,7 @@
       "id": "b461ac63de65f866",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "陕西省2027年电力市场化交易实施方案",
@@ -864,7 +1299,7 @@
       "id": "857a11a598414420",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "黑龙江省2027年增量新能源项目机制电价竞价公告：总规模6.56亿千瓦时 机制电价0.16~0.3元/千瓦时",
@@ -879,7 +1314,7 @@
       "id": "30fe24a058691179",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "陕西2027年电力零售交易重要事项提醒（五）",
@@ -939,7 +1374,7 @@
       "id": "24e29f63512df0df",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "2026年12月国网四川工商业代理购电价格行情及趋势",
@@ -954,7 +1389,7 @@
       "id": "f6b0f7bdf5984457",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "2026年12月电网代理购电价格解析",
@@ -969,7 +1404,7 @@
       "id": "a99468b04a5ff46e",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "环比最高涨幅38.7%！2026年12月电网企业代理购电价格公布！",
@@ -984,7 +1419,7 @@
       "id": "4108e1c955b44a5e",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "四川绿色电力交易消费核算实施细则（V2.0）：独立储能放电电量不核发绿证",
@@ -1029,7 +1464,7 @@
       "id": "7898aa6fe637bd93",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "黑龙江2027年年度电力零售交易的风险提示：警惕价格陷阱、阴阳合同等风险",
@@ -1119,7 +1554,7 @@
       "id": "42e9da68a28af3bd",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "陕西电价新政：系统运行费分时 电费账单会怎么变？",
@@ -1134,7 +1569,7 @@
       "id": "ff460d102e01a1af",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "广州电力交易中心印发《南方区域跨省区数年绿色电力交易工作方案》",
@@ -1329,7 +1764,7 @@
       "id": "6a6d1d4563497343",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "云南电力市场2026年第十二批虚拟电厂注册信息公示",
@@ -1344,7 +1779,7 @@
       "id": "0c5f9bcf8189f458",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "云南首个绿电直连算力中心在玉溪开工建设",
@@ -1359,7 +1794,7 @@
       "id": "5293d0e7957012e6",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-01T05:27:06.976Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "冬看风 夏看热：陕西电价的季节规律与冬季交易启示",
@@ -1449,7 +1884,7 @@
       "id": "4085ef21554064c7",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T06:04:36.454Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "新疆电力交易中心2026年10月用户平均到户电价公布",
@@ -1464,7 +1899,7 @@
       "id": "79e6d64b5824d1ff",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T06:04:36.454Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "冀北电力交易中心公示：1家售电公司市场注销",
@@ -1539,7 +1974,7 @@
       "id": "1c0d03225b92a9e5",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T06:04:36.454Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "北京市电力市场化交易结算指引（2027年）：售电公司月度批零价差>1.2倍年度平均批零价差 超额部分与用户分享",
@@ -1629,7 +2064,7 @@
       "id": "56b32def3578f8c7",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T06:04:36.454Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "成交338.86亿千瓦时！甘肃省2027年省内电力中长期年度交易常态化开市",
@@ -1659,7 +2094,7 @@
       "id": "57d5b80289f5678b",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T06:04:36.454Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "陕西优化新能源存量项目机制电量事项：集中式光伏按上网电量70%纳入、集中式/分散式风电按上网电量65%纳入",
@@ -1914,7 +2349,7 @@
       "id": "c18f8690680c0d96",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T23:11:28.536Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "重庆公布第一批绿电直连试点项目名单",
@@ -1944,7 +2379,7 @@
       "id": "d184ab853fa33a58",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-27T23:11:28.536Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "走向聚得好、报得优的主动交易！ 晶澳智慧能源在虚拟电厂专委会年会分享三条深化路径",
@@ -2484,7 +2919,7 @@
       "id": "1335a0b897095bd7",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-26T23:31:32.409Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "江苏2027年机制电价竞价启动",
@@ -2529,7 +2964,7 @@
       "id": "ef83a7e142148cf1",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-26T23:31:32.409Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "湖南两个细则：明确构网型储能补偿！鼓励配建储能整体参与市场",
@@ -2649,7 +3084,7 @@
       "id": "2ec44d130654c53e",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-25T06:20:15.043Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "国家能源局发布2026年1-10月份全国电力统计数据",
@@ -2694,7 +3129,7 @@
       "id": "374f26f6b7d5c6b1",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-25T06:20:15.043Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "吉林开展2027年增量新能源项目机制电价竞价工作：机制电量总规模93.22亿千瓦时",
@@ -2829,7 +3264,7 @@
       "id": "6a3b221ab8337fc8",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-25T06:20:15.043Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "中长期合约固定价占比50％！山东2027年电力市场建设新政发布！",
@@ -3114,7 +3549,7 @@
       "id": "3b55d8f43487f6d0",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-25T23:32:57.439Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "解读｜从“管主体”到“管运行” ——评我国首部电力零售市场基本规则",
@@ -3474,7 +3909,7 @@
       "id": "4a415821da94b7a6",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-24T23:48:30.824Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "《西藏电力市场异常行为监测与处置实施细则》征求意见",
@@ -3594,7 +4029,7 @@
       "id": "dcc9de3f02742bc6",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-23T05:01:39.446Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "超1000万元！国家电投/海螺/格力等50个储能项目获补贴",
@@ -4044,7 +4479,7 @@
       "id": "b2da74e16af7ee5d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-20T05:06:22.945Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "投产！新一代百万千瓦清洁煤电示范工程",
@@ -4704,7 +5139,7 @@
       "id": "c167751abbbff4b9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-18T05:22:51.461Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "河北南网电力零售市场实施细则（V4.1版）",
@@ -5844,7 +6279,7 @@
       "id": "8554092db6ae2349",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-16T04:04:30.466Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "政策鼓励不代表就能盈利 “十五五”新型储能发展逻辑与盈利机制",
@@ -6054,7 +6489,7 @@
       "id": "b4bd2f67871d44c4",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-16T13:22:34.948Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "河南拟优化完善工商业分时电价政策：系统运行费被纳入分时浮动！",
@@ -6069,7 +6504,7 @@
       "id": "44672deee1da066c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-16T13:22:34.948Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "2027年福建省电力中长期市场交易方案公开征求意见",
@@ -6594,7 +7029,7 @@
       "id": "340ab632b8745ae9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-12T05:08:47.757Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "0.38元/Wh！宁德时代/亿纬动力入围200MWh储能电芯采购",
@@ -6984,7 +7419,7 @@
       "id": "05ead0e76a94d4b8",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-11T04:00:43.935Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "注资5亿元！阳光电源成立储能子公司！",
@@ -7959,7 +8394,7 @@
       "id": "f28a9fb6659bcf9e",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-06T04:29:58.401Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "均为风电！河南下发2.39GW煤电升级改造新能源项目",
@@ -10224,7 +10659,7 @@
       "id": "a1678db7b200406f",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-02T13:05:57.542Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "附政策解读！安徽印发（2027年版）机制电价竞价细则",
@@ -10464,7 +10899,7 @@
       "id": "4f87727e13880218",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-30T03:48:05.666Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "25地电价上涨！2026年11月电网企业代理购电价格公布！",
@@ -10479,7 +10914,7 @@
       "id": "f43cf778bf5baec8",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-30T03:48:05.666Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "内蒙古电力集团2026年11月工商业电力客户代理购电价格公告",
@@ -10494,7 +10929,7 @@
       "id": "5901a98801450e28",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-30T03:48:05.666Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "宁夏新型经营主体参与市场交易方案：分布式储能项目聚合参与辅助服务市场 收益由虚拟电厂运营商通过服务费方式传导",
@@ -10614,7 +11049,7 @@
       "id": "7c88d775afe3cbbe",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-30T11:13:45.615Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "云南能源监管办制定印发云南电力市场负面行为清单",
@@ -11004,7 +11439,7 @@
       "id": "ee5a786a132329d6",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-29T11:18:26.580Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "南方区域电力市场信息披露实施细则（2026年V1.0版）发布",
@@ -13269,7 +13704,7 @@
       "id": "4debdced13056707",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-21T03:41:09.250Z",
-      "lastCheckedAt": "2026-12-02T12:54:43.826Z"
+      "lastCheckedAt": "2026-12-03T17:04:59.131Z"
     },
     {
       "title": "南网区域电价高位运行：从脉冲到常态，紧平衡格局延续",
