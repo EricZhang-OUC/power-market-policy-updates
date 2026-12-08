@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T05:26:50.451Z",
+  "checkedAt": "2026-12-08T03:57:46.869Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86660
+          "bytes": 86725
         }
       ],
       "stopReason": "single-page",
@@ -598,15 +598,20 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 108563
+          "bytes": 108944
         }
       ],
       "stopReason": "single-page",
-      "listed": 83,
+      "listed": 85,
       "selected": 25,
       "listErrors": [],
       "failures": [],
       "entries": [
+        {
+          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
+          "date": "2026-12-08",
+          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
+        },
         {
           "title": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知",
           "date": "2026-12-01",
@@ -651,11 +656,6 @@
           "title": "国家能源局公告 2026年第3号",
           "date": "2026-09-14",
           "url": "https://www.nea.gov.cn/20260914/cf012a88d0fa4297b6219b506bc72ed0/c.html"
-        },
-        {
-          "title": "关于2026年7月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
-          "date": "2026-09-04",
-          "url": "https://www.nea.gov.cn/20260904/324fdc3e4908431392b82d19ab10de6b/c.html"
         },
         {
           "title": "《供电企业信息公开实施办法》政策解读",
@@ -743,16 +743,16 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 12325
+          "bytes": 12736
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1086735
+          "bytes": 1087303
         }
       ],
       "stopReason": "json-feed-end",
       "listed": 999,
-      "selected": 115,
+      "selected": 116,
       "listErrors": [],
       "failures": [
         {
@@ -762,6 +762,11 @@
         }
       ],
       "entries": [
+        {
+          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
+          "date": "2026-12-08",
+          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
+        },
         {
           "title": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知",
           "date": "2026-12-01",
@@ -1677,19 +1682,24 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 11564
+          "bytes": 12371
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 725667
+          "bytes": 727322
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 694,
-      "selected": 63,
+      "listed": 695,
+      "selected": 64,
       "listErrors": [],
       "failures": [],
       "entries": [
+        {
+          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
+          "date": "2026-12-08",
+          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
+        },
         {
           "title": "国家能源局公告 2026年第6号",
           "date": "2026-11-27",
@@ -2607,7 +2617,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/col/col59960/index.html",
-          "bytes": 23096
+          "bytes": 23147
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59960&unitid=745545&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
@@ -2616,7 +2626,7 @@
       ],
       "stopReason": "unparsed-page",
       "listed": 45,
-      "selected": 5,
+      "selected": 4,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -2639,11 +2649,6 @@
           "title": "《山东省虚拟电厂建设运行管理办法（征求意见稿）》征求意见公告",
           "date": "2026-03-16",
           "url": "http://nyj.shandong.gov.cn/art/2026/3/16/art_59960_10311433.html"
-        },
-        {
-          "title": "关于公开征求《山东省抽水蓄能项目管理实施细则（征求意见稿）》意见的通知",
-          "date": "2026-03-05",
-          "url": "http://nyj.shandong.gov.cn/art/2026/3/5/art_59960_10311333.html"
         }
       ]
     },
