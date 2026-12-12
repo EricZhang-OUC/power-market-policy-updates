@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T07:27:48.581Z",
+  "checkedAt": "2026-12-12T07:24:12.900Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86583
+          "bytes": 86591
         }
       ],
       "stopReason": "single-page",
@@ -638,11 +638,11 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109350
+          "bytes": 108983
         }
       ],
       "stopReason": "single-page",
-      "listed": 88,
+      "listed": 83,
       "selected": 25,
       "listErrors": [],
       "failures": [],
@@ -738,29 +738,29 @@
           "url": "https://www.nea.gov.cn/20251107/8b990f43dc774fc88c643614205e383d/c.html"
         },
         {
+          "title": "华东能源监管局召开上海电力调频辅助服务市场专题会",
+          "date": "2026-12-11",
+          "url": "https://www.nea.gov.cn/20261211/f48da2657d9441b39e73ea5a106bc10a/c.html"
+        },
+        {
+          "title": "南方能源监管局召开南方区域电力市场交易座谈会",
+          "date": "2026-12-11",
+          "url": "https://www.nea.gov.cn/20261211/abe8e2b2fa064a859f6a2ff0665b4aa2/c.html"
+        },
+        {
+          "title": "新疆能源监管办指导电力交易机构开展电力交易平台风险防控应急演练",
+          "date": "2026-12-11",
+          "url": "https://www.nea.gov.cn/20261211/fa1ac0b2ffcc4e669d885f51a9c0cd0c/c.html"
+        },
+        {
+          "title": "浙江能源监管办组织开展浙江电力市场实施细则修订工作",
+          "date": "2026-12-11",
+          "url": "https://www.nea.gov.cn/20261211/56cde105775f42c586a5ca1eea71bb08/c.html"
+        },
+        {
           "title": "虚拟电厂如何参与市场交易？指引来了",
           "date": "2026-12-11",
           "url": "https://www.nea.gov.cn/20261211/4cd2b4cfd8e64b368cc90fd7dd6b0460/c.html"
-        },
-        {
-          "title": "浙江能源监管办组织开展“人工智能+”电力市场监管研究",
-          "date": "2026-12-08",
-          "url": "https://www.nea.gov.cn/20261208/a08baff415024650b54d18129dd90da9/c.html"
-        },
-        {
-          "title": "西北能源监管局观摩指导国网青海省电力公司2026年迎峰度冬暨极端天气电力保供联合反事故演习",
-          "date": "2026-12-08",
-          "url": "https://www.nea.gov.cn/20261208/0f93301f3c114e0d8628f94808452468/c.html"
-        },
-        {
-          "title": "华东能源监管局部署启动迎峰度冬能源电力保供工作",
-          "date": "2026-12-08",
-          "url": "https://www.nea.gov.cn/20261208/628e59fb48c642e181a6d47d28f97d50/c.html"
-        },
-        {
-          "title": "山东能源监管办召开迎峰度冬能源保供专题座谈会",
-          "date": "2026-12-08",
-          "url": "https://www.nea.gov.cn/20261208/ccc8bdc755054dd3a4047d421e987bdf/c.html"
         },
         {
           "title": "关于2026年10月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
@@ -2579,19 +2579,19 @@
       "pages": [
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 19039
+          "bytes": 19159
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 18994
+          "bytes": 19154
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 18977
+          "bytes": 19126
         }
       ],
       "stopReason": "page-limit",
-      "listed": 41,
+      "listed": 42,
       "selected": 9,
       "listErrors": [],
       "failures": [],
