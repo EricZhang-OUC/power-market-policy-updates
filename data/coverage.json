@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T05:27:47.335Z",
+  "checkedAt": "2026-12-15T11:51:01.381Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86603
+          "bytes": 86673
         }
       ],
       "stopReason": "single-page",
@@ -638,12 +638,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 108968
+          "bytes": 109190
         }
       ],
       "stopReason": "single-page",
-      "listed": 83,
-      "selected": 25,
+      "listed": 85,
+      "selected": 23,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -686,11 +686,6 @@
           "title": "关于2026年9月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
           "date": "2026-11-02",
           "url": "https://www.nea.gov.cn/20261102/567b561e1eb846c3910b6efeafa55f5e/c.html"
-        },
-        {
-          "title": "国家能源局公告 2026年第4号",
-          "date": "2026-10-21",
-          "url": "https://www.nea.gov.cn/20261021/35115ff2391547fc9d2cf3e4af2c669c/c.html"
         },
         {
           "title": "《供电企业信息公开实施办法》政策解读",
@@ -738,6 +733,11 @@
           "url": "https://www.nea.gov.cn/20251107/8b990f43dc774fc88c643614205e383d/c.html"
         },
         {
+          "title": "华北能源监管局组织开展蒙西电力市场应急演练",
+          "date": "2026-12-15",
+          "url": "https://www.nea.gov.cn/20261215/1802f53d90474137a6d1618a2a98e934/c.html"
+        },
+        {
           "title": "华东能源监管局召开上海电力调频辅助服务市场专题会",
           "date": "2026-12-11",
           "url": "https://www.nea.gov.cn/20261211/f48da2657d9441b39e73ea5a106bc10a/c.html"
@@ -746,16 +746,6 @@
           "title": "南方能源监管局召开南方区域电力市场交易座谈会",
           "date": "2026-12-11",
           "url": "https://www.nea.gov.cn/20261211/abe8e2b2fa064a859f6a2ff0665b4aa2/c.html"
-        },
-        {
-          "title": "新疆能源监管办指导电力交易机构开展电力交易平台风险防控应急演练",
-          "date": "2026-12-11",
-          "url": "https://www.nea.gov.cn/20261211/fa1ac0b2ffcc4e669d885f51a9c0cd0c/c.html"
-        },
-        {
-          "title": "浙江能源监管办组织开展浙江电力市场实施细则修订工作",
-          "date": "2026-12-11",
-          "url": "https://www.nea.gov.cn/20261211/56cde105775f42c586a5ca1eea71bb08/c.html"
         },
         {
           "title": "虚拟电厂如何参与市场交易？指引来了",
@@ -783,11 +773,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 13566
+          "bytes": 13671
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1088389
+          "bytes": 1088755
         }
       ],
       "stopReason": "json-feed-end",
@@ -1398,11 +1388,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_fa9dea7db62643b385c9dfc13f1a9285.json",
-          "bytes": 13166
+          "bytes": 12905
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_7290c82b05cc4d49be4971ade193edfc.json",
-          "bytes": 1118120
+          "bytes": 1118297
         }
       ],
       "stopReason": "json-feed-end",
@@ -1727,15 +1717,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 13156
+          "bytes": 13396
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 731761
+          "bytes": 733093
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 698,
+      "listed": 699,
       "selected": 65,
       "listErrors": [],
       "failures": [],
@@ -2454,11 +2444,11 @@
         },
         {
           "url": "https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json",
-          "bytes": 269036
+          "bytes": 269464
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 1119,
+      "listed": 1121,
       "selected": 2,
       "listErrors": [],
       "failures": [],
@@ -2667,7 +2657,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/col/col59960/index.html",
-          "bytes": 23471
+          "bytes": 23346
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59960&unitid=745545&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
@@ -2859,40 +2849,36 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 8339
-        },
-        {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
-          "bytes": 8371
-        },
-        {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=3&isAllList=1",
-          "bytes": 8087
-        },
-        {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=4&isAllList=1",
-          "bytes": 8351
-        },
-        {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=5&isAllList=1",
-          "bytes": 8219
-        },
-        {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=6&isAllList=1",
           "bytes": 8406
         },
         {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=7&isAllList=1",
-          "bytes": 8306
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
+          "bytes": 8336
         },
         {
-          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=8&isAllList=1",
-          "bytes": 8300
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=3&isAllList=1",
+          "bytes": 8106
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=4&isAllList=1",
+          "bytes": 8318
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=5&isAllList=1",
+          "bytes": 8296
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=6&isAllList=1",
+          "bytes": 8347
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=7&isAllList=1",
+          "bytes": 8327
         }
       ],
       "stopReason": "passed-history-start",
-      "listed": 128,
-      "selected": 28,
+      "listed": 112,
+      "selected": 27,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -2925,11 +2911,6 @@
           "title": "政策解读：《关于加强和规范绿电直连发展的通知》",
           "date": "2026-07-08",
           "url": "http://nyj.shandong.gov.cn/art/2026/7/8/art_100396_10312597.html"
-        },
-        {
-          "title": "关于加强和规范绿电直连发展的通知",
-          "date": "2026-07-08",
-          "url": "http://nyj.shandong.gov.cn/art/2026/7/8/art_100393_10312595.html"
         },
         {
           "title": "关于印发《山东省虚拟电厂建设运行管理办法》的通知",
