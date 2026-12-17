@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T11:25:13.181Z",
+  "checkedAt": "2026-12-17T19:32:30.225Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86702
+          "bytes": 86758
         }
       ],
       "stopReason": "single-page",
@@ -633,12 +633,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109127
+          "bytes": 109442
         }
       ],
       "stopReason": "single-page",
-      "listed": 85,
-      "selected": 23,
+      "listed": 84,
+      "selected": 22,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -736,11 +736,6 @@
           "title": "华东能源监管局召开上海电力调频辅助服务市场专题会",
           "date": "2026-12-11",
           "url": "https://www.nea.gov.cn/20261211/f48da2657d9441b39e73ea5a106bc10a/c.html"
-        },
-        {
-          "title": "南方能源监管局召开南方区域电力市场交易座谈会",
-          "date": "2026-12-11",
-          "url": "https://www.nea.gov.cn/20261211/abe8e2b2fa064a859f6a2ff0665b4aa2/c.html"
         },
         {
           "title": "虚拟电厂如何参与市场交易？指引来了",
