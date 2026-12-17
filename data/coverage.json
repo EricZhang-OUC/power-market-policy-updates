@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T04:02:41.644Z",
+  "checkedAt": "2026-12-17T11:25:13.181Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86864
+          "bytes": 86702
         }
       ],
       "stopReason": "single-page",
@@ -90,20 +90,20 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
-          "bytes": 46165
+          "bytes": 44919
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_1.html",
-          "bytes": 44655
+          "bytes": 43111
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_2.html",
-          "bytes": 47311
+          "bytes": 49899
         }
       ],
       "stopReason": "page-limit",
       "listed": 168,
-      "selected": 20,
+      "selected": 19,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -201,11 +201,6 @@
           "title": "国家能源局有关负责同志就《关于促进新能源消纳和调控的指导意见》答记者问",
           "date": "2025-11-10",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202511/t20251110_1401474.html"
-        },
-        {
-          "title": "关于印发《电力现货连续运行地区市场建设指引》的通知(发改能源〔2025〕1171号)",
-          "date": "2025-09-12",
-          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202509/t20250912_1400454.html"
         }
       ]
     },
@@ -421,19 +416,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/",
-          "bytes": 87156
+          "bytes": 82363
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_1.html",
-          "bytes": 76119
+          "bytes": 79023
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_2.html",
-          "bytes": 82425
+          "bytes": 78377
         }
       ],
       "stopReason": "page-limit",
-      "listed": 123,
+      "listed": 125,
       "selected": 13,
       "listErrors": [],
       "failures": [],
@@ -2682,7 +2677,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 16169
+          "bytes": 8443
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
@@ -2839,7 +2834,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 16132
+          "bytes": 8406
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
