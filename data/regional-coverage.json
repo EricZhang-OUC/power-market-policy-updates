@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T22:34:00.870Z",
+  "checkedAt": "2026-12-17T04:05:57.484Z",
   "since": "2026-01-01",
   "note": "已配置官方栏目采集记录，不代表覆盖所有省区及每个部门",
   "sources": [
@@ -8,15 +8,15 @@
       "pages": [
         {
           "url": "https://dbj.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 19643
+          "bytes": 19680
         },
         {
           "url": "https://dbj.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 19528
+          "bytes": 19540
         },
         {
           "url": "https://dbj.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 19654
+          "bytes": 19615
         }
       ],
       "listed": 39,
@@ -29,15 +29,15 @@
       "pages": [
         {
           "url": "https://dbj.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 19386
+          "bytes": 19584
         },
         {
           "url": "https://dbj.nea.gov.cn/dtyw/tzgg/index_1.html",
-          "bytes": 19175
+          "bytes": 19160
         },
         {
           "url": "https://dbj.nea.gov.cn/dtyw/tzgg/index_2.html",
-          "bytes": 19121
+          "bytes": 19166
         }
       ],
       "listed": 39,
@@ -182,15 +182,15 @@
       "pages": [
         {
           "url": "https://gsb.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 19864
+          "bytes": 19822
         },
         {
           "url": "https://gsb.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 19840
+          "bytes": 19873
         },
         {
           "url": "https://gsb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 19763
+          "bytes": 19751
         }
       ],
       "listed": 45,
@@ -660,19 +660,19 @@
       "pages": [
         {
           "url": "https://hzj.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 23384
+          "bytes": 23327
         },
         {
           "url": "https://hzj.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 23388
+          "bytes": 23409
         },
         {
           "url": "https://hzj.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 23294
+          "bytes": 23330
         }
       ],
       "listed": 45,
-      "selected": 0,
+      "selected": 1,
       "failures": [],
       "listErrors": []
     },
@@ -901,7 +901,7 @@
       "pages": [
         {
           "url": "https://scb.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 20749
+          "bytes": 20885
         },
         {
           "url": "https://scb.nea.gov.cn/dtyw/tzgg/index_1.html",
@@ -952,15 +952,15 @@
       "pages": [
         {
           "url": "https://sxb.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 21312
+          "bytes": 21279
         },
         {
           "url": "https://sxb.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 21247
+          "bytes": 21267
         },
         {
           "url": "https://sxb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 21338
+          "bytes": 21321
         }
       ],
       "listed": 45,
@@ -973,15 +973,15 @@
       "pages": [
         {
           "url": "https://sxb.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 21825
+          "bytes": 21823
         },
         {
           "url": "https://sxb.nea.gov.cn/dtyw/tzgg/index_1.html",
-          "bytes": 21837
+          "bytes": 21841
         },
         {
           "url": "https://sxb.nea.gov.cn/dtyw/tzgg/index_2.html",
-          "bytes": 21820
+          "bytes": 21831
         }
       ],
       "listed": 45,
@@ -1337,7 +1337,7 @@
       "pages": [
         {
           "url": "https://nyj.nmg.gov.cn/",
-          "bytes": 96280
+          "bytes": 96330
         }
       ],
       "listed": 43,
@@ -1380,7 +1380,7 @@
       "pages": [
         {
           "url": "https://drc.gd.gov.cn/snyj/index.html",
-          "bytes": 48886
+          "bytes": 48950
         }
       ],
       "listed": 27,
