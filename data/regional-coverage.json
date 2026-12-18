@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T03:27:59.126Z",
+  "checkedAt": "2026-12-18T11:00:26.842Z",
   "since": "2026-01-01",
   "note": "已配置官方栏目采集记录，不代表覆盖所有省区及每个部门",
   "sources": [
@@ -131,7 +131,7 @@
       "pages": [
         {
           "url": "https://fjb.nea.gov.cn/xxgk/zcfg/",
-          "bytes": 27327
+          "bytes": 27320
         },
         {
           "url": "https://fjb.nea.gov.cn/xxgk/zcfg/index_1.html",
@@ -148,15 +148,15 @@
       "pages": [
         {
           "url": "https://fjb.nea.gov.cn/xxgk/zcjd/",
-          "bytes": 27388
+          "bytes": 27351
         },
         {
           "url": "https://fjb.nea.gov.cn/xxgk/zcjd/index_1.html",
-          "bytes": 27266
+          "bytes": 27341
         },
         {
           "url": "https://fjb.nea.gov.cn/xxgk/zcjd/index_2.html",
-          "bytes": 27557
+          "bytes": 27494
         }
       ],
       "listed": 44,
@@ -262,15 +262,15 @@
       "pages": [
         {
           "url": "https://gzb.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 19434
+          "bytes": 19435
         },
         {
           "url": "https://gzb.nea.gov.cn/dtyw/tzgg/index_1.html",
-          "bytes": 19458
+          "bytes": 19452
         },
         {
           "url": "https://gzb.nea.gov.cn/dtyw/tzgg/index_2.html",
-          "bytes": 19383
+          "bytes": 19389
         }
       ],
       "listed": 45,
@@ -511,11 +511,11 @@
       "pages": [
         {
           "url": "https://henb.nea.gov.cn/xxgk/zcfg/",
-          "bytes": 24549
+          "bytes": 24568
         },
         {
           "url": "https://henb.nea.gov.cn/xxgk/zcfg/index_1.html",
-          "bytes": 24495
+          "bytes": 24523
         }
       ],
       "listed": 30,
@@ -880,15 +880,15 @@
       "pages": [
         {
           "url": "https://scb.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 20788
+          "bytes": 20736
         },
         {
           "url": "https://scb.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 20704
+          "bytes": 20756
         },
         {
           "url": "https://scb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 20809
+          "bytes": 20769
         }
       ],
       "listed": 45,
@@ -1325,23 +1325,23 @@
     },
     {
       "sourceId": "nmg-nyj-notices",
-      "pages": [],
-      "listed": 1,
-      "selected": 2,
-      "failures": [],
-      "listErrors": [
+      "pages": [
         {
           "url": "https://nyj.nmg.gov.cn/tzgg/",
-          "error": "fetch failed"
+          "bytes": 63698
         }
-      ]
+      ],
+      "listed": 18,
+      "selected": 5,
+      "failures": [],
+      "listErrors": []
     },
     {
       "sourceId": "nmg-nyj-home",
       "pages": [
         {
           "url": "https://nyj.nmg.gov.cn/",
-          "bytes": 96252
+          "bytes": 96118
         }
       ],
       "listed": 43,
@@ -1354,7 +1354,7 @@
       "pages": [
         {
           "url": "https://drc.gd.gov.cn/ywtz/index.html",
-          "bytes": 54323
+          "bytes": 54291
         }
       ],
       "listed": 25,
@@ -1398,7 +1398,7 @@
     },
     {
       "sourceId": "sx-nyj-interpretation",
-      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
     },
     {
       "sourceId": "sx-nyj-consultation",

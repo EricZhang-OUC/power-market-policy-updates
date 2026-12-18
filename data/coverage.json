@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T03:24:28.093Z",
+  "checkedAt": "2026-12-18T10:57:07.005Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86611
+          "bytes": 86739
         }
       ],
       "stopReason": "single-page",
@@ -633,12 +633,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109463
+          "bytes": 109554
         }
       ],
       "stopReason": "single-page",
-      "listed": 84,
-      "selected": 22,
+      "listed": 85,
+      "selected": 23,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -658,29 +658,24 @@
           "url": "https://www.nea.gov.cn/20261201/46b6b5e071354df5b8fce160fadb2bcf/c.html"
         },
         {
-          "title": "国家能源局公告 2026年第6号",
-          "date": "2026-11-27",
-          "url": "https://www.nea.gov.cn/20261127/4b0e2def81bd4768a04d7f52203aada4/c.html"
-        },
-        {
           "title": "关于印发《“十五五”新型储能实施方案》的通知",
           "date": "2026-11-13",
           "url": "https://www.nea.gov.cn/20261113/bb7e8be257fb43048ca17184be6cb27f/c.html"
         },
         {
-          "title": "国家能源局关于推动煤电与新能源融合发展的实施意见",
-          "date": "2026-10-21",
-          "url": "https://www.nea.gov.cn/20261021/fbd5cb3be4584be88f63046ffb0155fc/c.html"
+          "title": "关于2026年11月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html"
+        },
+        {
+          "title": "国家能源局公告 2026年第6号",
+          "date": "2026-11-27",
+          "url": "https://www.nea.gov.cn/20261127/4b0e2def81bd4768a04d7f52203aada4/c.html"
         },
         {
           "title": "国家能源局公告 2026年第5号",
           "date": "2026-11-02",
           "url": "https://www.nea.gov.cn/20261102/af04409304d44bfb89c9880f55b70dff/c.html"
-        },
-        {
-          "title": "关于2026年9月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
-          "date": "2026-11-02",
-          "url": "https://www.nea.gov.cn/20261102/567b561e1eb846c3910b6efeafa55f5e/c.html"
         },
         {
           "title": "《供电企业信息公开实施办法》政策解读",
@@ -708,11 +703,6 @@
           "url": "https://www.nea.gov.cn/20261113/6a2b2141529448ddb8650df1784abe73/c.html"
         },
         {
-          "title": "一图读懂 | “十五五”新型储能实施方案",
-          "date": "2026-11-13",
-          "url": "https://www.nea.gov.cn/20261113/e01150d49f6f4a04ad851cb40887401d/c.html"
-        },
-        {
           "title": "国家能源局综合司关于内蒙古电力交易中心开展绿色电力证书交易请示的复函",
           "date": "2026-06-25",
           "url": "https://www.nea.gov.cn/20260625/5d6aff8953ba4cb6b104dfdea6c0fbae/c.html"
@@ -728,14 +718,29 @@
           "url": "https://www.nea.gov.cn/20251107/8b990f43dc774fc88c643614205e383d/c.html"
         },
         {
-          "title": "华北能源监管局组织开展蒙西电力市场应急演练",
-          "date": "2026-12-15",
-          "url": "https://www.nea.gov.cn/20261215/1802f53d90474137a6d1618a2a98e934/c.html"
+          "title": "东北能源监管局完善小时级绿电交易机制赋能东北区域绿色低碳转型",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/45d313988eb742dba08fe42d7747c42f/c.html"
         },
         {
-          "title": "华东能源监管局召开上海电力调频辅助服务市场专题会",
-          "date": "2026-12-11",
-          "url": "https://www.nea.gov.cn/20261211/f48da2657d9441b39e73ea5a106bc10a/c.html"
+          "title": "华东能源监管局参加安徽省2026—2027年迎峰度冬能源电力保供实战应急演练暨动员部署会议",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/d8f547a305a04f71ab783076d1f808c9/c.html"
+        },
+        {
+          "title": "华中能源监管局督导调研迎峰度冬电力保供工作",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/a7bd4306ee5b45c498857111c873a523/c.html"
+        },
+        {
+          "title": "浙江能源监管办召开绿电、绿证及碳市场专题座谈会",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/62817e9a697e4647b69d239e741f0ee9/c.html"
+        },
+        {
+          "title": "湖南能源监管办完善并网运行和辅助服务管理",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/42ebe299cc4844249bdd350cd93d8711/c.html"
         },
         {
           "title": "虚拟电厂如何参与市场交易？指引来了",
@@ -763,11 +768,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 13671
+          "bytes": 14147
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1088755
+          "bytes": 1089089
         }
       ],
       "stopReason": "json-feed-end",
@@ -1378,11 +1383,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_fa9dea7db62643b385c9dfc13f1a9285.json",
-          "bytes": 12905
+          "bytes": 12947
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_7290c82b05cc4d49be4971ade193edfc.json",
-          "bytes": 1118297
+          "bytes": 1118673
         }
       ],
       "stopReason": "json-feed-end",
@@ -1707,19 +1712,24 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 13396
+          "bytes": 13576
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 733093
+          "bytes": 734361
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 699,
-      "selected": 65,
+      "listed": 700,
+      "selected": 66,
       "listErrors": [],
       "failures": [],
       "entries": [
+        {
+          "title": "关于2026年11月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
+          "date": "2026-12-18",
+          "url": "https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html"
+        },
         {
           "title": "国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告",
           "date": "2026-12-11",
@@ -2056,15 +2066,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_323f40996d5b4b0bbfea850ea9018f09.json",
-          "bytes": 11459
+          "bytes": 10705
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_694d98bc00ff4b8aa78ee2782c27acba.json",
-          "bytes": 324850
+          "bytes": 326818
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 297,
+      "listed": 299,
       "selected": 59,
       "listErrors": [],
       "failures": [],
@@ -2639,18 +2649,335 @@
     },
     {
       "sourceId": "sd-nyj-interpretation",
-      "error": "fetch failed",
-      "pages": []
+      "pages": [
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
+          "bytes": 8443
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
+          "bytes": 8085
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=3&isAllList=1",
+          "bytes": 8345
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=4&isAllList=1",
+          "bytes": 8327
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=5&isAllList=1",
+          "bytes": 8244
+        }
+      ],
+      "stopReason": "passed-history-start",
+      "listed": 80,
+      "selected": 20,
+      "listErrors": [],
+      "failures": [],
+      "entries": [
+        {
+          "title": "政策解读：《山东省能源行政处罚裁量权基准（2026年版）》",
+          "date": "2026-11-04",
+          "url": "http://nyj.shandong.gov.cn/art/2026/11/4/art_100396_10314335.html"
+        },
+        {
+          "title": "政策解读：《关于加快推动新能源场站配建储能高质量发展的通知》",
+          "date": "2026-08-31",
+          "url": "http://nyj.shandong.gov.cn/art/2026/8/31/art_100396_10313215.html"
+        },
+        {
+          "title": "政策解读：《山东省新能源领域场景建设实施方案》",
+          "date": "2026-07-20",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
+        },
+        {
+          "title": "一图读懂：《关于加强和规范绿电直连发展的通知》",
+          "date": "2026-07-10",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/10/art_100396_10312616.html"
+        },
+        {
+          "title": "政策解读：《关于加强和规范绿电直连发展的通知》",
+          "date": "2026-07-08",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/8/art_100396_10312597.html"
+        },
+        {
+          "title": "政策解读：《山东省抽水蓄能项目管理实施细则》",
+          "date": "2026-07-06",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/6/art_100396_10312557.html"
+        },
+        {
+          "title": "政策解读：《山东省有序推动绿电直连发展实施方案》",
+          "date": "2025-12-01",
+          "url": "http://nyj.shandong.gov.cn/art/2025/12/1/art_100396_10310473.html"
+        },
+        {
+          "title": "【一图读懂】加快新型储能产业高质量发展的指导意见",
+          "date": "2024-08-13",
+          "url": "http://nyj.shandong.gov.cn/art/2024/7/30/art_100396_10305314.html"
+        },
+        {
+          "title": "充分发挥价格引导作用 支持新型储能健康发展",
+          "date": "2023-11-09",
+          "url": "http://nyj.shandong.gov.cn/art/2023/11/13/art_100396_10301655.html"
+        },
+        {
+          "title": "《山东省能源行政处罚裁量权基准》政策解读",
+          "date": "2023-10-31",
+          "url": "http://nyj.shandong.gov.cn/art/2023/10/10/art_100396_10301436.html"
+        },
+        {
+          "title": "【一图读懂】山东积极开展配建储能转为独立储能试点",
+          "date": "2023-08-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/23/art_100396_10300753.html"
+        },
+        {
+          "title": "《关于开展我省配建储能转为独立储能试点工作的通知》政策解读",
+          "date": "2023-08-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/23/art_100396_10300574.html"
+        },
+        {
+          "title": "政策产业资本三方合力 长时储能商业化可期",
+          "date": "2023-08-12",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/14/art_100396_10301575.html"
+        },
+        {
+          "title": "【一图读懂】进一步规范新型储能项目管理",
+          "date": "2023-08-09",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/9/art_100396_10301998.html"
+        },
+        {
+          "title": "进一步规范项目管理 保障新型储能健康发展",
+          "date": "2023-08-08",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/9/art_100396_10301997.html"
+        },
+        {
+          "title": "【一图读懂】推动长时储能试点应用促进先进储能技术规模化发展",
+          "date": "2023-07-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/7/25/art_100396_10301708.html"
+        },
+        {
+          "title": "推动长时储能试点应用 促进先进储能技术规模化发展",
+          "date": "2023-07-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/7/25/art_100396_10301656.html"
+        },
+        {
+          "title": "《山东省新型储能工程发展行动方案》解读",
+          "date": "2022-12-30",
+          "url": "http://nyj.shandong.gov.cn/art/2022/12/30/art_100396_10295574.html"
+        },
+        {
+          "title": "《关于促进我省新型储能示范项目健康发展的若干措施》政策解读",
+          "date": "2022-09-01",
+          "url": "http://nyj.shandong.gov.cn/art/2022/9/1/art_100396_10293614.html"
+        },
+        {
+          "title": "权威发布丨山东绘就“十四五”电力发展蓝图，构建新型电力系统 助力“双碳”目标实现",
+          "date": "2022-06-10",
+          "url": "http://nyj.shandong.gov.cn/art/2022/6/10/art_100396_10295413.html"
+        }
+      ]
     },
     {
       "sourceId": "sd-nyj-consultation",
-      "error": "fetch failed",
-      "pages": []
+      "pages": [
+        {
+          "url": "http://nyj.shandong.gov.cn/col/col59978/index.html",
+          "bytes": 18427
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59978&unitid=745919&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
+          "bytes": 49
+        }
+      ],
+      "stopReason": "unparsed-page",
+      "listed": 31,
+      "selected": 1,
+      "listErrors": [],
+      "failures": [],
+      "entries": [
+        {
+          "title": "关于公开征求《山东省能源行政处罚裁量基准（征求意见稿）》意见的通知",
+          "date": "2026-07-27",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/27/art_59978_10313655.html"
+        }
+      ]
     },
     {
       "sourceId": "sd-nyj-disclosure",
-      "error": "fetch failed",
-      "pages": []
+      "pages": [
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
+          "bytes": 8406
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
+          "bytes": 8336
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=3&isAllList=1",
+          "bytes": 8106
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=4&isAllList=1",
+          "bytes": 8318
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=5&isAllList=1",
+          "bytes": 8296
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=6&isAllList=1",
+          "bytes": 8347
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=7&isAllList=1",
+          "bytes": 8327
+        }
+      ],
+      "stopReason": "passed-history-start",
+      "listed": 112,
+      "selected": 27,
+      "listErrors": [],
+      "failures": [],
+      "entries": [
+        {
+          "title": "政策解读：《山东省能源行政处罚裁量权基准（2026年版）》",
+          "date": "2026-11-04",
+          "url": "http://nyj.shandong.gov.cn/art/2026/11/4/art_100396_10314335.html"
+        },
+        {
+          "title": "政策解读：《关于加快推动新能源场站配建储能高质量发展的通知》",
+          "date": "2026-08-31",
+          "url": "http://nyj.shandong.gov.cn/art/2026/8/31/art_100396_10313215.html"
+        },
+        {
+          "title": "政策解读：《山东省新能源领域场景建设实施方案》",
+          "date": "2026-07-20",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
+        },
+        {
+          "title": "山东省能源局关于印发《山东省新能源领域场景建设实施方案》的通知",
+          "date": "2026-07-20",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100393_10312676.html"
+        },
+        {
+          "title": "一图读懂：《关于加强和规范绿电直连发展的通知》",
+          "date": "2026-07-10",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/10/art_100396_10312616.html"
+        },
+        {
+          "title": "政策解读：《关于加强和规范绿电直连发展的通知》",
+          "date": "2026-07-08",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/8/art_100396_10312597.html"
+        },
+        {
+          "title": "关于印发《山东省虚拟电厂建设运行管理办法》的通知",
+          "date": "2026-07-07",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/7/art_100393_10312575.html"
+        },
+        {
+          "title": "关于印发《山东省抽水蓄能项目管理实施细则》的通知",
+          "date": "2026-07-06",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/6/art_100393_10312555.html"
+        },
+        {
+          "title": "政策解读：《山东省抽水蓄能项目管理实施细则》",
+          "date": "2026-07-06",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/6/art_100396_10312557.html"
+        },
+        {
+          "title": "政策解读：《山东省有序推动绿电直连发展实施方案》",
+          "date": "2025-12-01",
+          "url": "http://nyj.shandong.gov.cn/art/2025/12/1/art_100396_10310473.html"
+        },
+        {
+          "title": "关于将国家能源博兴发电有限公司#1、#2机组补充纳入适用煤电容量电价机制机组清单的通知",
+          "date": "2025-04-02",
+          "url": "http://nyj.shandong.gov.cn/art/2025/4/3/art_100393_10309215.html"
+        },
+        {
+          "title": "山东省人民政府办公厅印发《关于健全完善新能源消纳体系机制促进能源高质量发展的若干措施》的通知",
+          "date": "2024-12-17",
+          "url": "http://nyj.shandong.gov.cn/art/2024/12/18/art_100393_10306933.html"
+        },
+        {
+          "title": "【一图读懂】加快新型储能产业高质量发展的指导意见",
+          "date": "2024-08-13",
+          "url": "http://nyj.shandong.gov.cn/art/2024/7/30/art_100396_10305314.html"
+        },
+        {
+          "title": "关于印发《加快新型储能产业高质量发展的指导意见》的通知",
+          "date": "2024-08-09",
+          "url": "http://nyj.shandong.gov.cn/art/2024/8/9/art_100393_10305295.html"
+        },
+        {
+          "title": "关于印发《支持新型储能健康有序发展若干政策措施》的通知",
+          "date": "2023-11-09",
+          "url": "http://nyj.shandong.gov.cn/art/2023/11/13/art_100393_10301654.html"
+        },
+        {
+          "title": "《山东省能源行政处罚裁量权基准》政策解读",
+          "date": "2023-10-31",
+          "url": "http://nyj.shandong.gov.cn/art/2023/10/10/art_100396_10301436.html"
+        },
+        {
+          "title": "【一图读懂】山东积极开展配建储能转为独立储能试点",
+          "date": "2023-08-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/23/art_100396_10300753.html"
+        },
+        {
+          "title": "《关于开展我省配建储能转为独立储能试点工作的通知》政策解读",
+          "date": "2023-08-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/23/art_100396_10300574.html"
+        },
+        {
+          "title": "政策产业资本三方合力 长时储能商业化可期",
+          "date": "2023-08-12",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/14/art_100396_10301575.html"
+        },
+        {
+          "title": "【一图读懂】进一步规范新型储能项目管理",
+          "date": "2023-08-09",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/9/art_100396_10301998.html"
+        },
+        {
+          "title": "关于加强新型储能入库项目管理工作的通知",
+          "date": "2023-08-08",
+          "url": "http://nyj.shandong.gov.cn/art/2023/8/9/art_100393_10301996.html"
+        },
+        {
+          "title": "关于印发《关于支持长时储能试点应用的若干措施》的通知",
+          "date": "2023-07-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/7/25/art_100393_10301573.html"
+        },
+        {
+          "title": "【一图读懂】推动长时储能试点应用促进先进储能技术规模化发展",
+          "date": "2023-07-23",
+          "url": "http://nyj.shandong.gov.cn/art/2023/7/25/art_100396_10301708.html"
+        },
+        {
+          "title": "《山东省新型储能工程发展行动方案》解读",
+          "date": "2022-12-30",
+          "url": "http://nyj.shandong.gov.cn/art/2022/12/30/art_100396_10295574.html"
+        },
+        {
+          "title": "山东省能源局关于印发《山东省新型储能工程发展行动方案》的通知",
+          "date": "2022-12-29",
+          "url": "http://nyj.shandong.gov.cn/art/2022/12/30/art_100393_10295573.html"
+        },
+        {
+          "title": "《关于促进我省新型储能示范项目健康发展的若干措施》政策解读",
+          "date": "2022-09-01",
+          "url": "http://nyj.shandong.gov.cn/art/2022/9/1/art_100396_10293614.html"
+        },
+        {
+          "title": "关于印发《关于促进我省新型储能示范项目健康发展的若干措施》的通知",
+          "date": "2022-09-01",
+          "url": "http://nyj.shandong.gov.cn/art/2022/9/1/art_100393_10293613.html"
+        }
+      ]
     },
     {
       "sourceId": "sd-fgw",
