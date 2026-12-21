@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T19:03:06.478Z",
+  "checkedAt": "2026-12-21T03:20:48.908Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86741
+          "bytes": 86683
         }
       ],
       "stopReason": "single-page",
@@ -44,11 +44,6 @@
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261209_1410497.html"
         },
         {
-          "title": "国家能源局有关负责同志就《电网公平开放监管办法》答记者问",
-          "date": "2026-12-04",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261204_1410407.html"
-        },
-        {
           "title": "《电网公平开放监管办法》 2026年第52号令",
           "date": "2026-12-04",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html"
@@ -57,6 +52,11 @@
           "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
           "date": "2026-12-01",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html"
+        },
+        {
+          "title": "国家能源局有关负责同志就《电网公平开放监管办法》答记者问",
+          "date": "2026-12-04",
+          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261204_1410407.html"
         },
         {
           "title": "国家能源局有关负责同志就《虚拟电厂参与电力市场交易工作指引》答记者问",
@@ -90,19 +90,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
-          "bytes": 44919
+          "bytes": 44927
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_1.html",
-          "bytes": 43111
+          "bytes": 42705
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_2.html",
-          "bytes": 49899
+          "bytes": 49829
         }
       ],
       "stopReason": "page-limit",
-      "listed": 168,
+      "listed": 167,
       "selected": 19,
       "listErrors": [],
       "failures": [],
@@ -633,12 +633,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109507
+          "bytes": 109401
         }
       ],
       "stopReason": "single-page",
-      "listed": 86,
-      "selected": 23,
+      "listed": 84,
+      "selected": 24,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -676,6 +676,11 @@
           "title": "国家能源局公告 2026年第5号",
           "date": "2026-11-02",
           "url": "https://www.nea.gov.cn/20261102/af04409304d44bfb89c9880f55b70dff/c.html"
+        },
+        {
+          "title": "关于2026年9月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
+          "date": "2026-11-02",
+          "url": "https://www.nea.gov.cn/20261102/567b561e1eb846c3910b6efeafa55f5e/c.html"
         },
         {
           "title": "《供电企业信息公开实施办法》政策解读",
@@ -768,11 +773,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 14147
+          "bytes": 13950
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1089089
+          "bytes": 1088794
         }
       ],
       "stopReason": "json-feed-end",
@@ -1712,15 +1717,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 13576
+          "bytes": 13379
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 734361
+          "bytes": 733076
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 700,
+      "listed": 699,
       "selected": 66,
       "listErrors": [],
       "failures": [],
@@ -2644,8 +2649,43 @@
     },
     {
       "sourceId": "sd-nyj-notices",
-      "error": "connect ENETUNREACH 2409:8c3c:4:3::12:80 - Local (:::0)",
-      "pages": []
+      "pages": [
+        {
+          "url": "http://nyj.shandong.gov.cn/col/col59960/index.html",
+          "bytes": 23322
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59960&unitid=745545&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
+          "bytes": 49
+        }
+      ],
+      "stopReason": "unparsed-page",
+      "listed": 45,
+      "selected": 4,
+      "listErrors": [],
+      "failures": [],
+      "entries": [
+        {
+          "title": "关于做好2027年全省电力市场建设有关工作的通知",
+          "date": "2026-12-10",
+          "url": "http://nyj.shandong.gov.cn/art/2026/12/10/art_59960_10315175.html"
+        },
+        {
+          "title": "关于公开征求《山东省能源行政处罚裁量基准（征求意见稿）》意见的通知",
+          "date": "2026-07-27",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/27/art_59960_10312755.html"
+        },
+        {
+          "title": "关于做好2026年下半年全省电力市场建设有关工作的通知",
+          "date": "2026-06-11",
+          "url": "http://nyj.shandong.gov.cn/art/2026/6/11/art_59960_10312276.html"
+        },
+        {
+          "title": "关于印发《山东省促进虚拟电厂高质量发展方案》的通知",
+          "date": "2026-03-27",
+          "url": "http://nyj.shandong.gov.cn/art/2026/3/27/art_59960_10311577.html"
+        }
+      ]
     },
     {
       "sourceId": "sd-nyj-interpretation",
@@ -2809,7 +2849,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 16132
+          "bytes": 8406
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
