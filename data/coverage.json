@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T03:20:48.908Z",
+  "checkedAt": "2026-12-21T12:33:41.935Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86683
+          "bytes": 86596
         }
       ],
       "stopReason": "single-page",
@@ -633,24 +633,24 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109401
+          "bytes": 109076
         }
       ],
       "stopReason": "single-page",
-      "listed": 84,
-      "selected": 24,
+      "listed": 83,
+      "selected": 21,
       "listErrors": [],
       "failures": [],
       "entries": [
         {
+          "title": "国家能源局关于修订印发《电力并网运行管理规定》的通知",
+          "date": "2026-12-21",
+          "url": "https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html"
+        },
+        {
           "title": "国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告",
           "date": "2026-12-11",
           "url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html"
-        },
-        {
-          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
-          "date": "2026-12-08",
-          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
         },
         {
           "title": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知",
@@ -668,19 +668,19 @@
           "url": "https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html"
         },
         {
+          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
+          "date": "2026-12-08",
+          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
+        },
+        {
           "title": "国家能源局公告 2026年第6号",
           "date": "2026-11-27",
           "url": "https://www.nea.gov.cn/20261127/4b0e2def81bd4768a04d7f52203aada4/c.html"
         },
         {
-          "title": "国家能源局公告 2026年第5号",
-          "date": "2026-11-02",
-          "url": "https://www.nea.gov.cn/20261102/af04409304d44bfb89c9880f55b70dff/c.html"
-        },
-        {
-          "title": "关于2026年9月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
-          "date": "2026-11-02",
-          "url": "https://www.nea.gov.cn/20261102/567b561e1eb846c3910b6efeafa55f5e/c.html"
+          "title": "《电力并网运行管理规定》政策解读",
+          "date": "2026-12-21",
+          "url": "https://www.nea.gov.cn/20261221/63ed17eaa1354508aed36451c86b9bd9/c.html"
         },
         {
           "title": "《供电企业信息公开实施办法》政策解读",
@@ -701,11 +701,6 @@
           "title": "从“聚起来”到“用得好” 虚拟电厂迈入价值释放新阶段——《中国虚拟电厂发展报告（2026）》解读",
           "date": "2026-11-19",
           "url": "https://www.nea.gov.cn/20261119/34a783e4c6aa437b86fdd61e5a84a2cc/c.html"
-        },
-        {
-          "title": "国家能源局有关负责同志就《“十五五”新型储能实施方案》答记者问",
-          "date": "2026-11-13",
-          "url": "https://www.nea.gov.cn/20261113/6a2b2141529448ddb8650df1784abe73/c.html"
         },
         {
           "title": "国家能源局综合司关于内蒙古电力交易中心开展绿色电力证书交易请示的复函",
@@ -743,19 +738,9 @@
           "url": "https://www.nea.gov.cn/20261218/62817e9a697e4647b69d239e741f0ee9/c.html"
         },
         {
-          "title": "湖南能源监管办完善并网运行和辅助服务管理",
-          "date": "2026-12-18",
-          "url": "https://www.nea.gov.cn/20261218/42ebe299cc4844249bdd350cd93d8711/c.html"
-        },
-        {
           "title": "虚拟电厂如何参与市场交易？指引来了",
           "date": "2026-12-11",
           "url": "https://www.nea.gov.cn/20261211/4cd2b4cfd8e64b368cc90fd7dd6b0460/c.html"
-        },
-        {
-          "title": "关于2026年10月全国新增建档立卡新能源发电（不含户用光伏）项目情况的公告",
-          "date": "2026-11-24",
-          "url": "https://www.nea.gov.cn/20261124/a4cfe5ac7f8440b2a2376b428dffd2da/c.html"
         },
         {
           "title": "如何理解《可再生能源绿色电力证书管理实施细则（试行）》（国能发资质规〔2025〕107 号）中规定绿证交易价格大于0元？采购绿证后，代理环节无偿分配给用户的模式，是否属于绿证交易行为？",
@@ -773,16 +758,16 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 13950
+          "bytes": 13227
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1088794
+          "bytes": 1089010
         }
       ],
       "stopReason": "json-feed-end",
       "listed": 999,
-      "selected": 117,
+      "selected": 118,
       "listErrors": [],
       "failures": [
         {
@@ -792,6 +777,11 @@
         }
       ],
       "entries": [
+        {
+          "title": "国家能源局关于修订印发《电力并网运行管理规定》的通知",
+          "date": "2026-12-21",
+          "url": "https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html"
+        },
         {
           "title": "国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告",
           "date": "2026-12-11",
@@ -1388,19 +1378,24 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_fa9dea7db62643b385c9dfc13f1a9285.json",
-          "bytes": 12947
+          "bytes": 12873
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_7290c82b05cc4d49be4971ade193edfc.json",
-          "bytes": 1118673
+          "bytes": 1118818
         }
       ],
       "stopReason": "json-feed-end",
       "listed": 998,
-      "selected": 61,
+      "selected": 62,
       "listErrors": [],
       "failures": [],
       "entries": [
+        {
+          "title": "国家能源局关于修订印发《电力并网运行管理规定》的通知",
+          "date": "2026-12-21",
+          "url": "https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html"
+        },
         {
           "title": "国家能源局关于修订印发《供电企业信息公开实施办法》的通知",
           "date": "2026-12-01",
@@ -1717,15 +1712,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 13379
+          "bytes": 13125
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 733076
+          "bytes": 735197
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 699,
+      "listed": 701,
       "selected": 66,
       "listErrors": [],
       "failures": [],
@@ -2071,19 +2066,24 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_323f40996d5b4b0bbfea850ea9018f09.json",
-          "bytes": 10705
+          "bytes": 10876
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_694d98bc00ff4b8aa78ee2782c27acba.json",
-          "bytes": 326818
+          "bytes": 327790
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 299,
-      "selected": 59,
+      "listed": 300,
+      "selected": 60,
       "listErrors": [],
       "failures": [],
       "entries": [
+        {
+          "title": "《电力并网运行管理规定》政策解读",
+          "date": "2026-12-21",
+          "url": "https://www.nea.gov.cn/20261221/63ed17eaa1354508aed36451c86b9bd9/c.html"
+        },
         {
           "title": "《供电企业信息公开实施办法》政策解读",
           "date": "2026-12-02",
