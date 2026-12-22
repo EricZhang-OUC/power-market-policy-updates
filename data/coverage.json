@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T05:01:01.162Z",
+  "checkedAt": "2026-12-22T12:27:04.592Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,12 +9,12 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86680
+          "bytes": 87357
         }
       ],
       "stopReason": "single-page",
       "listed": 86,
-      "selected": 13,
+      "selected": 10,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -34,6 +34,11 @@
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202612/t20261208_1410482.html"
         },
         {
+          "title": "《电网公平开放监管办法》 2026年第52号令",
+          "date": "2026-12-04",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html"
+        },
+        {
           "title": "国家发展改革委、国家能源局、市场监管总局联合印发《售电公司管理办法》",
           "date": "2026-12-09",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261209_1410498.html"
@@ -42,26 +47,6 @@
           "title": "国家能源局有关负责同志就《售电公司管理办法》答记者问",
           "date": "2026-12-09",
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261209_1410497.html"
-        },
-        {
-          "title": "《电网公平开放监管办法》 2026年第52号令",
-          "date": "2026-12-04",
-          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html"
-        },
-        {
-          "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知(发改办能源〔2026〕814号)",
-          "date": "2026-12-01",
-          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html"
-        },
-        {
-          "title": "国家能源局有关负责同志就《电网公平开放监管办法》答记者问",
-          "date": "2026-12-04",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261204_1410407.html"
-        },
-        {
-          "title": "国家能源局有关负责同志就《虚拟电厂参与电力市场交易工作指引》答记者问",
-          "date": "2026-12-01",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261201_1409188.html"
         },
         {
           "title": "国家发展改革委关于向社会公开征求《电力零售市场基本规则（试行）》（公开征求意见稿）意见的公告",
@@ -90,19 +75,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
-          "bytes": 44927
+          "bytes": 46077
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_1.html",
-          "bytes": 42705
+          "bytes": 42267
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_2.html",
-          "bytes": 49829
+          "bytes": 50291
         }
       ],
       "stopReason": "page-limit",
-      "listed": 167,
+      "listed": 169,
       "selected": 19,
       "listErrors": [],
       "failures": [],
@@ -209,15 +194,15 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/",
-          "bytes": 45495
+          "bytes": 42491
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/index_1.html",
-          "bytes": 36543
+          "bytes": 39869
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/index_2.html",
-          "bytes": 56345
+          "bytes": 56025
         }
       ],
       "stopReason": "page-limit",
@@ -416,19 +401,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/",
-          "bytes": 82363
+          "bytes": 79028
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_1.html",
-          "bytes": 79023
+          "bytes": 80307
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_2.html",
-          "bytes": 78377
+          "bytes": 72417
         }
       ],
       "stopReason": "page-limit",
-      "listed": 125,
+      "listed": 130,
       "selected": 13,
       "listErrors": [],
       "failures": [],
@@ -633,11 +618,11 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109037
+          "bytes": 109029
         }
       ],
       "stopReason": "single-page",
-      "listed": 83,
+      "listed": 84,
       "selected": 21,
       "listErrors": [],
       "failures": [],
@@ -2475,20 +2460,20 @@
       "pages": [
         {
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 19405
+          "bytes": 19398
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/index_1.html",
-          "bytes": 19271
+          "bytes": 19303
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/index_2.html",
-          "bytes": 19226
+          "bytes": 19262
         }
       ],
       "stopReason": "page-limit",
       "listed": 42,
-      "selected": 13,
+      "selected": 12,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -2551,11 +2536,6 @@
           "title": "关于征求《山东省新能源和新型并网主体涉网安全能力提升工作方案》意见的函",
           "date": "2025-06-24",
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/202506/t20250624_283284.html"
-        },
-        {
-          "title": "关于山东电力现货市场由试运行转正式运行的通知",
-          "date": "2024-06-17",
-          "url": "https://sdb.nea.gov.cn/dtyw/tzgg/202406/t20240617_264674.html"
         }
       ]
     },
@@ -2564,20 +2544,20 @@
       "pages": [
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 19159
+          "bytes": 19255
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 19154
+          "bytes": 19143
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 19126
+          "bytes": 19162
         }
       ],
       "stopReason": "page-limit",
       "listed": 42,
-      "selected": 9,
+      "selected": 8,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -2620,11 +2600,6 @@
           "title": "山东能源监管办创新完善市场机制服务算电协同高质量发展",
           "date": "2026-09-01",
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/202609/t20260901_307920.html"
-        },
-        {
-          "title": "山东能源监管办以市场化手段推动储能高质量规模化发展",
-          "date": "2026-08-13",
-          "url": "https://sdb.nea.gov.cn/dtyw/jgdt/202608/t20260813_306666.html"
         }
       ]
     },
@@ -2844,7 +2819,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 16132
+          "bytes": 8406
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
