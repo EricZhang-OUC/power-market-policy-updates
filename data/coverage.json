@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T22:22:38.389Z",
+  "checkedAt": "2026-12-22T05:01:01.162Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86596
+          "bytes": 86680
         }
       ],
       "stopReason": "single-page",
@@ -633,7 +633,7 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109076
+          "bytes": 109037
         }
       ],
       "stopReason": "single-page",
@@ -2652,7 +2652,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/col/col59960/index.html",
-          "bytes": 23322
+          "bytes": 23313
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59960&unitid=745545&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
@@ -2661,7 +2661,7 @@
       ],
       "stopReason": "unparsed-page",
       "listed": 45,
-      "selected": 4,
+      "selected": 3,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -2679,11 +2679,6 @@
           "title": "关于做好2026年下半年全省电力市场建设有关工作的通知",
           "date": "2026-06-11",
           "url": "http://nyj.shandong.gov.cn/art/2026/6/11/art_59960_10312276.html"
-        },
-        {
-          "title": "关于印发《山东省促进虚拟电厂高质量发展方案》的通知",
-          "date": "2026-03-27",
-          "url": "http://nyj.shandong.gov.cn/art/2026/3/27/art_59960_10311577.html"
         }
       ]
     },
@@ -2849,7 +2844,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 8406
+          "bytes": 16132
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
