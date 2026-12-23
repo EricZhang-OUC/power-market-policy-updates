@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T04:13:23.247Z",
+  "checkedAt": "2026-12-23T12:00:24.287Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,12 +9,12 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 87308
+          "bytes": 87461
         }
       ],
       "stopReason": "single-page",
       "listed": 86,
-      "selected": 8,
+      "selected": 7,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -52,11 +52,6 @@
           "title": "国家发展改革委关于向社会公开征求《电力市场风险防控管理办法（公开征求意见稿）》意见的公告",
           "date": "",
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlscfxfkglbf"
-        },
-        {
-          "title": "国家发展改革委关于向社会公开征求《售电公司管理办法（公开征求意见稿）》意见的公告",
-          "date": "",
-          "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/sdgsglbf"
         }
       ]
     },
@@ -480,15 +475,15 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/hdjl/yjzq/",
-          "bytes": 14920
+          "bytes": 14864
         },
         {
           "url": "https://www.ndrc.gov.cn/hdjl/yjzq/index_1.html",
-          "bytes": 14714
+          "bytes": 14845
         },
         {
           "url": "https://www.ndrc.gov.cn/hdjl/yjzq/index_2.html",
-          "bytes": 14682
+          "bytes": 14694
         }
       ],
       "stopReason": "page-limit",
@@ -608,12 +603,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 108999
+          "bytes": 109348
         }
       ],
       "stopReason": "single-page",
-      "listed": 85,
-      "selected": 21,
+      "listed": 86,
+      "selected": 18,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -693,24 +688,9 @@
           "url": "https://www.nea.gov.cn/20251107/8b990f43dc774fc88c643614205e383d/c.html"
         },
         {
-          "title": "东北能源监管局完善小时级绿电交易机制赋能东北区域绿色低碳转型",
-          "date": "2026-12-18",
-          "url": "https://www.nea.gov.cn/20261218/45d313988eb742dba08fe42d7747c42f/c.html"
-        },
-        {
-          "title": "华东能源监管局参加安徽省2026—2027年迎峰度冬能源电力保供实战应急演练暨动员部署会议",
-          "date": "2026-12-18",
-          "url": "https://www.nea.gov.cn/20261218/d8f547a305a04f71ab783076d1f808c9/c.html"
-        },
-        {
-          "title": "华中能源监管局督导调研迎峰度冬电力保供工作",
-          "date": "2026-12-18",
-          "url": "https://www.nea.gov.cn/20261218/a7bd4306ee5b45c498857111c873a523/c.html"
-        },
-        {
-          "title": "浙江能源监管办召开绿电、绿证及碳市场专题座谈会",
-          "date": "2026-12-18",
-          "url": "https://www.nea.gov.cn/20261218/62817e9a697e4647b69d239e741f0ee9/c.html"
+          "title": "东北能源监管局协同联动 高效应对东北各省冬季电力负荷创新高",
+          "date": "2026-12-23",
+          "url": "https://www.nea.gov.cn/20261223/28a736c2839d4401b5f732dc80e3dbd1/c.html"
         },
         {
           "title": "虚拟电厂如何参与市场交易？指引来了",
@@ -733,11 +713,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 13227
+          "bytes": 12592
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1089010
+          "bytes": 1089321
         }
       ],
       "stopReason": "json-feed-end",
@@ -1687,15 +1667,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 13125
+          "bytes": 13293
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 735197
+          "bytes": 736457
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 701,
+      "listed": 702,
       "selected": 66,
       "listErrors": [],
       "failures": [],
@@ -2424,11 +2404,11 @@
         },
         {
           "url": "https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json",
-          "bytes": 269464
+          "bytes": 269730
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 1121,
+      "listed": 1122,
       "selected": 2,
       "listErrors": [],
       "failures": [],
