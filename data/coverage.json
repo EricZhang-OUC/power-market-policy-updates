@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T04:19:36.916Z",
+  "checkedAt": "2026-12-24T12:05:07.393Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,12 +9,12 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 87547
+          "bytes": 87514
         }
       ],
       "stopReason": "single-page",
       "listed": 86,
-      "selected": 7,
+      "selected": 4,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -22,21 +22,6 @@
           "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知",
           "date": "2026-12-01",
           "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261201_1409186.html"
-        },
-        {
-          "title": "关于修订印发《售电公司管理办法》的通知(发改能源规〔2026〕1741号)",
-          "date": "2026-12-09",
-          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202612/t20261208_1410482.html"
-        },
-        {
-          "title": "国家发展改革委、国家能源局、市场监管总局联合印发《售电公司管理办法》",
-          "date": "2026-12-09",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261209_1410498.html"
-        },
-        {
-          "title": "国家能源局有关负责同志就《售电公司管理办法》答记者问",
-          "date": "2026-12-09",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261209_1410497.html"
         },
         {
           "title": "国家发展改革委关于向社会公开征求《电力零售市场基本规则（试行）》（公开征求意见稿）意见的公告",
@@ -60,19 +45,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
-          "bytes": 45559
+          "bytes": 46459
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_1.html",
-          "bytes": 41853
+          "bytes": 42423
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_2.html",
-          "bytes": 51183
+          "bytes": 51209
         }
       ],
       "stopReason": "page-limit",
-      "listed": 169,
+      "listed": 172,
       "selected": 19,
       "listErrors": [],
       "failures": [],
@@ -386,19 +371,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/",
-          "bytes": 79028
+          "bytes": 80620
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_1.html",
-          "bytes": 80307
+          "bytes": 76107
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_2.html",
-          "bytes": 72417
+          "bytes": 74345
         }
       ],
       "stopReason": "page-limit",
-      "listed": 130,
+      "listed": 124,
       "selected": 13,
       "listErrors": [],
       "failures": [],
@@ -603,11 +588,11 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109289
+          "bytes": 109110
         }
       ],
       "stopReason": "single-page",
-      "listed": 87,
+      "listed": 86,
       "selected": 18,
       "listErrors": [],
       "failures": [],
@@ -2404,11 +2389,11 @@
         },
         {
           "url": "https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json",
-          "bytes": 269730
+          "bytes": 269986
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 1122,
+      "listed": 1123,
       "selected": 2,
       "listErrors": [],
       "failures": [],
@@ -2632,7 +2617,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 8443
+          "bytes": 16169
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
