@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T12:00:22.686Z",
+  "checkedAt": "2026-12-25T20:27:47.265Z",
   "since": "2026-01-01",
   "note": "已配置官方栏目采集记录，不代表覆盖所有省区及每个部门",
   "sources": [
@@ -317,11 +317,11 @@
       "pages": [
         {
           "url": "https://hbj.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 23854
+          "bytes": 23875
         },
         {
           "url": "https://hbj.nea.gov.cn/dtyw/tzgg/index_1.html",
-          "bytes": 24006
+          "bytes": 24012
         },
         {
           "url": "https://hbj.nea.gov.cn/dtyw/tzgg/index_2.html",
@@ -804,7 +804,7 @@
       "pages": [
         {
           "url": "https://nfj.nea.gov.cn/xwzx/jgdt/",
-          "bytes": 22097
+          "bytes": 21424
         },
         {
           "url": "https://nfj.nea.gov.cn/xwzx/jgdt/index_1.html",
@@ -825,7 +825,7 @@
       "pages": [
         {
           "url": "https://nfj.nea.gov.cn/xwzx/tzgg/",
-          "bytes": 21961
+          "bytes": 21288
         },
         {
           "url": "https://nfj.nea.gov.cn/xwzx/tzgg/index_1.html",
@@ -863,7 +863,7 @@
       "pages": [
         {
           "url": "https://nfj.nea.gov.cn/xxgk/zcjd/",
-          "bytes": 30641
+          "bytes": 29968
         },
         {
           "url": "https://nfj.nea.gov.cn/xxgk/zcjd/index_1.html",
@@ -1394,7 +1394,7 @@
     },
     {
       "sourceId": "sx-nyj-notices",
-      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
     },
     {
       "sourceId": "sx-nyj-interpretation",
@@ -1402,7 +1402,7 @@
     },
     {
       "sourceId": "sx-nyj-consultation",
-      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
     }
   ]
 }
