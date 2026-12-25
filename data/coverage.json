@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T20:27:53.587Z",
+  "checkedAt": "2026-12-25T04:01:26.476Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -588,12 +588,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109110
+          "bytes": 108879
         }
       ],
       "stopReason": "single-page",
-      "listed": 86,
-      "selected": 18,
+      "listed": 84,
+      "selected": 17,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -673,14 +673,9 @@
           "url": "https://www.nea.gov.cn/20251107/8b990f43dc774fc88c643614205e383d/c.html"
         },
         {
-          "title": "东北能源监管局协同联动 高效应对东北各省冬季电力负荷创新高",
-          "date": "2026-12-23",
-          "url": "https://www.nea.gov.cn/20261223/28a736c2839d4401b5f732dc80e3dbd1/c.html"
-        },
-        {
-          "title": "虚拟电厂如何参与市场交易？指引来了",
-          "date": "2026-12-11",
-          "url": "https://www.nea.gov.cn/20261211/4cd2b4cfd8e64b368cc90fd7dd6b0460/c.html"
+          "title": "甘肃能源监管办跟踪监管新能源汽车充电设施报装接电见实效",
+          "date": "2026-12-25",
+          "url": "https://www.nea.gov.cn/20261225/05a41243d79742fab1460d7a7521550f/c.html"
         },
         {
           "title": "如何理解《可再生能源绿色电力证书管理实施细则（试行）》（国能发资质规〔2025〕107 号）中规定绿证交易价格大于0元？采购绿证后，代理环节无偿分配给用户的模式，是否属于绿证交易行为？",
@@ -2774,7 +2769,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 8339
+          "bytes": 16065
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
@@ -2955,7 +2950,7 @@
     },
     {
       "sourceId": "sd-fgw",
-      "error": "connect ENETUNREACH 2409:8c3c:4:3::11:80 - Local (:::0)",
+      "error": "fetch failed",
       "pages": []
     },
     {
