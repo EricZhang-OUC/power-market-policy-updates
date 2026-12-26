@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T04:03:06.555Z",
+  "checkedAt": "2026-12-26T11:30:36.992Z",
   "since": "2026-01-01",
   "note": "已配置官方栏目采集记录，不代表覆盖所有省区及每个部门",
   "sources": [
@@ -1325,16 +1325,16 @@
     },
     {
       "sourceId": "nmg-nyj-notices",
-      "pages": [
+      "pages": [],
+      "listed": 1,
+      "selected": 2,
+      "failures": [],
+      "listErrors": [
         {
           "url": "https://nyj.nmg.gov.cn/tzgg/",
-          "bytes": 64200
+          "error": "fetch failed"
         }
-      ],
-      "listed": 18,
-      "selected": 6,
-      "failures": [],
-      "listErrors": []
+      ]
     },
     {
       "sourceId": "nmg-nyj-home",
@@ -1351,46 +1351,19 @@
     },
     {
       "sourceId": "gd-drc-notices",
-      "pages": [
-        {
-          "url": "https://drc.gd.gov.cn/ywtz/index.html",
-          "bytes": 54255
-        }
-      ],
-      "listed": 25,
-      "selected": 3,
-      "failures": [],
-      "listErrors": []
+      "error": "fetch failed"
     },
     {
       "sourceId": "gd-drc-public",
-      "error": "页面可读，但未解析到任何文件链接"
+      "error": "fetch failed"
     },
     {
       "sourceId": "gd-drc-interpretation",
-      "pages": [
-        {
-          "url": "https://drc.gd.gov.cn/zcjd5635/index.html",
-          "bytes": 52522
-        }
-      ],
-      "listed": 25,
-      "selected": 0,
-      "failures": [],
-      "listErrors": []
+      "error": "fetch failed"
     },
     {
       "sourceId": "gd-nyj",
-      "pages": [
-        {
-          "url": "https://drc.gd.gov.cn/snyj/index.html",
-          "bytes": 49148
-        }
-      ],
-      "listed": 27,
-      "selected": 0,
-      "failures": [],
-      "listErrors": []
+      "error": "fetch failed"
     },
     {
       "sourceId": "sx-nyj-notices",
@@ -1398,11 +1371,11 @@
     },
     {
       "sourceId": "sx-nyj-interpretation",
-      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
     },
     {
       "sourceId": "sx-nyj-consultation",
-      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
     }
   ]
 }

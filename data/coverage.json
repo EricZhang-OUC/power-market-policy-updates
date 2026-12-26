@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T03:59:53.525Z",
+  "checkedAt": "2026-12-26T11:27:17.000Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 87733
+          "bytes": 87866
         }
       ],
       "stopReason": "single-page",
@@ -2494,19 +2494,19 @@
       "pages": [
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/",
-          "bytes": 19210
+          "bytes": 19211
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/index_1.html",
-          "bytes": 19199
+          "bytes": 19211
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 19151
+          "bytes": 19112
         }
       ],
       "stopReason": "page-limit",
-      "listed": 43,
+      "listed": 42,
       "selected": 8,
       "listErrors": [],
       "failures": [],
