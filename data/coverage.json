@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T00:04:02.569Z",
+  "checkedAt": "2026-12-29T13:16:50.725Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,7 +9,7 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 87499
+          "bytes": 86804
         }
       ],
       "stopReason": "single-page",
@@ -61,19 +61,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
-          "bytes": 46459
+          "bytes": 46591
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_1.html",
-          "bytes": 42423
+          "bytes": 42663
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_2.html",
-          "bytes": 51209
+          "bytes": 51159
         }
       ],
       "stopReason": "page-limit",
-      "listed": 172,
+      "listed": 173,
       "selected": 19,
       "listErrors": [],
       "failures": [],
@@ -387,19 +387,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/",
-          "bytes": 80620
+          "bytes": 80666
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_1.html",
-          "bytes": 76107
+          "bytes": 74287
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_2.html",
-          "bytes": 74345
+          "bytes": 75971
         }
       ],
       "stopReason": "page-limit",
-      "listed": 124,
+      "listed": 127,
       "selected": 13,
       "listErrors": [],
       "failures": [],
@@ -650,12 +650,12 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109198
+          "bytes": 109103
         }
       ],
       "stopReason": "single-page",
-      "listed": 85,
-      "selected": 17,
+      "listed": 86,
+      "selected": 13,
       "listErrors": [],
       "failures": [],
       "entries": [
@@ -690,11 +690,6 @@
           "url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html"
         },
         {
-          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
-          "date": "2026-12-08",
-          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
-        },
-        {
           "title": "《电力并网运行管理规定》政策解读",
           "date": "2026-12-21",
           "url": "https://www.nea.gov.cn/20261221/63ed17eaa1354508aed36451c86b9bd9/c.html"
@@ -710,34 +705,19 @@
           "url": "https://www.nea.gov.cn/20261119/a7a1daae1c6e4657ad807f2509dd2e5b/c.html"
         },
         {
-          "title": "虚拟电厂迈入规模化发展新阶段——《中国虚拟电厂发展报告（2026）》解读",
-          "date": "2026-11-19",
-          "url": "https://www.nea.gov.cn/20261119/7504b3489a694054920e81f18fc3072f/c.html"
-        },
-        {
-          "title": "从“聚起来”到“用得好” 虚拟电厂迈入价值释放新阶段——《中国虚拟电厂发展报告（2026）》解读",
-          "date": "2026-11-19",
-          "url": "https://www.nea.gov.cn/20261119/34a783e4c6aa437b86fdd61e5a84a2cc/c.html"
-        },
-        {
           "title": "国家能源局综合司关于内蒙古电力交易中心开展绿色电力证书交易请示的复函",
           "date": "2026-06-25",
           "url": "https://www.nea.gov.cn/20260625/5d6aff8953ba4cb6b104dfdea6c0fbae/c.html"
         },
         {
-          "title": "国家能源局关于印发《可再生能源绿色电力证书管理实施细则（试行）》的通知",
-          "date": "2026-01-07",
-          "url": "https://www.nea.gov.cn/20260107/9a905f263a8b4aa4a06e1a96855cc8eb/c.html"
+          "title": "山西能源监管办深化“人工智能+”电力市场监管",
+          "date": "2026-12-29",
+          "url": "https://www.nea.gov.cn/20261229/3adeec10fbee4ffbb07bcabae3c5fde1/c.html"
         },
         {
-          "title": "国家能源局关于推进煤炭与新能源融合发展的指导意见",
-          "date": "2025-11-07",
-          "url": "https://www.nea.gov.cn/20251107/8b990f43dc774fc88c643614205e383d/c.html"
-        },
-        {
-          "title": "甘肃能源监管办跟踪监管新能源汽车充电设施报装接电见实效",
-          "date": "2026-12-25",
-          "url": "https://www.nea.gov.cn/20261225/05a41243d79742fab1460d7a7521550f/c.html"
+          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
+          "date": "2026-12-08",
+          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
         },
         {
           "title": "如何理解《可再生能源绿色电力证书管理实施细则（试行）》（国能发资质规〔2025〕107 号）中规定绿证交易价格大于0元？采购绿证后，代理环节无偿分配给用户的模式，是否属于绿证交易行为？",
@@ -755,11 +735,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 12726
+          "bytes": 12744
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1089683
+          "bytes": 1089895
         }
       ],
       "stopReason": "json-feed-end",
@@ -1380,11 +1360,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_fa9dea7db62643b385c9dfc13f1a9285.json",
-          "bytes": 12873
+          "bytes": 12878
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_7290c82b05cc4d49be4971ade193edfc.json",
-          "bytes": 1118818
+          "bytes": 1119030
         }
       ],
       "stopReason": "json-feed-end",
@@ -1714,15 +1694,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 13813
+          "bytes": 14075
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 737895
+          "bytes": 739245
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 703,
+      "listed": 704,
       "selected": 67,
       "listErrors": [],
       "failures": [],
@@ -2073,15 +2053,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_323f40996d5b4b0bbfea850ea9018f09.json",
-          "bytes": 10876
+          "bytes": 11412
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_694d98bc00ff4b8aa78ee2782c27acba.json",
-          "bytes": 327790
+          "bytes": 331580
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 300,
+      "listed": 303,
       "selected": 60,
       "listErrors": [],
       "failures": [],
@@ -2397,15 +2377,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_ed8253c59b864af093268fde3ad5664e.json",
-          "bytes": 12960
+          "bytes": 12744
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ad36b327694722a0b1e9a38c32c233.json",
-          "bytes": 345033
+          "bytes": 347234
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 328,
+      "listed": 330,
       "selected": 6,
       "listErrors": [],
       "failures": [],
@@ -2684,7 +2664,7 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 16169
+          "bytes": 8443
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD020207&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
@@ -2841,35 +2821,35 @@
       "pages": [
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=1&isAllList=1",
-          "bytes": 16065
+          "bytes": 8292
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=2&isAllList=1",
-          "bytes": 8371
+          "bytes": 8441
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=3&isAllList=1",
-          "bytes": 8087
+          "bytes": 8070
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=4&isAllList=1",
-          "bytes": 8351
+          "bytes": 8338
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=5&isAllList=1",
-          "bytes": 8219
+          "bytes": 8154
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=6&isAllList=1",
-          "bytes": 8406
+          "bytes": 8445
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=7&isAllList=1",
-          "bytes": 8306
+          "bytes": 8296
         },
         {
           "url": "http://nyj.shandong.gov.cn/module/xxgk/search.jsp?standardXxgk=1&infotypeId=SD0202&jdid=355&divid=div162733&area=&currpage=8&isAllList=1",
-          "bytes": 8300
+          "bytes": 8291
         }
       ],
       "stopReason": "passed-history-start",
