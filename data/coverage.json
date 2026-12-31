@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T04:32:24.459Z",
+  "checkedAt": "2026-12-31T12:53:00.211Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -9,12 +9,12 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/",
-          "bytes": 86929
+          "bytes": 87027
         }
       ],
       "stopReason": "single-page",
       "listed": 87,
-      "selected": 4,
+      "selected": 3,
       "listErrors": [],
       "failures": [
         {
@@ -34,11 +34,6 @@
         }
       ],
       "entries": [
-        {
-          "title": "关于印发《虚拟电厂参与电力市场交易工作指引》的通知",
-          "date": "2026-12-01",
-          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261201_1409186.html"
-        },
         {
           "title": "国家发展改革委关于向社会公开征求《电力零售市场基本规则（试行）》（公开征求意见稿）意见的公告",
           "date": "",
@@ -61,19 +56,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
-          "bytes": 48469
+          "bytes": 49429
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_1.html",
-          "bytes": 42257
+          "bytes": 42141
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/index_2.html",
-          "bytes": 51065
+          "bytes": 50679
         }
       ],
       "stopReason": "page-limit",
-      "listed": 176,
+      "listed": 177,
       "selected": 19,
       "listErrors": [],
       "failures": [],
@@ -387,19 +382,19 @@
       "pages": [
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/",
-          "bytes": 78542
+          "bytes": 76678
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_1.html",
-          "bytes": 78211
+          "bytes": 80477
         },
         {
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/index_2.html",
-          "bytes": 80081
+          "bytes": 79896
         }
       ],
       "stopReason": "page-limit",
-      "listed": 125,
+      "listed": 126,
       "selected": 13,
       "listErrors": [],
       "failures": [],
@@ -655,11 +650,11 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 110475
+          "bytes": 109894
         }
       ],
       "stopReason": "single-page",
-      "listed": 88,
+      "listed": 87,
       "selected": 18,
       "listErrors": [],
       "failures": [],
@@ -695,6 +690,11 @@
           "url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html"
         },
         {
+          "title": "国家能源局综合司关于向社会公开征求《售电公司信用评价标准（征求意见稿）》意见的公告",
+          "date": "2026-12-08",
+          "url": "https://www.nea.gov.cn/20261208/d1338a8c8e5948c1925e409c7229456f/c.html"
+        },
+        {
           "title": "以抽水蓄能高质量发展支撑新型电力系统建设——《关于进一步推动抽水蓄能高质量发展的指导意见》解读",
           "date": "2026-12-31",
           "url": "https://www.nea.gov.cn/20261231/ae5f09ccf9514afeb224dd47bd76db4a/c.html"
@@ -711,7 +711,7 @@
         },
         {
           "title": "规范新业态并网运行 着力推动新型电力系统建设——《电力领域新业态并网技术经济规范（暂行）》解读之四",
-          "date": "2026-12-31",
+          "date": "2026-12-30",
           "url": "https://www.nea.gov.cn/20261231/3d3ffaed4f2e45ce86a148ab6527f6c7/c.html"
         },
         {
@@ -725,29 +725,24 @@
           "url": "https://www.nea.gov.cn/20260625/5d6aff8953ba4cb6b104dfdea6c0fbae/c.html"
         },
         {
-          "title": "以科学布局提升竞争力 推动抽水蓄能高质量发展——《关于进一步推动抽水蓄能高质量发展的指导意见》解读",
-          "date": "2026-12-30",
-          "url": "https://www.nea.gov.cn/20261230/d2bd61f8ea514199adb02a8e57c6871a/c.html"
+          "title": "华中能源监管局聚焦群众急难愁盼 积极破解分布式新能源并网难题",
+          "date": "2026-12-31",
+          "url": "https://www.nea.gov.cn/20261231/761aab3ff5274a86a6d9472b628cb39a/c.html"
         },
         {
-          "title": "前瞻谋划抽水蓄能长时发展 增强新型电力系统调节韧性——《关于进一步推动抽水蓄能高质量发展的指导意见》解读",
-          "date": "2026-12-30",
-          "url": "https://www.nea.gov.cn/20261230/bca3e617c97a4507bfa969104b0f49ed/c.html"
+          "title": "江苏能源监管办赴南京开展迎峰度冬电力保供暨供电服务现场督导调研",
+          "date": "2026-12-31",
+          "url": "https://www.nea.gov.cn/20261231/87fb7af848e747ceb8e5991832d96b6d/c.html"
         },
         {
-          "title": "坚持需求导向和创新赋能 持续推动抽水蓄能行业高质量发展——《关于进一步推动抽水蓄能高质量发展的指导意见》解读",
-          "date": "2026-12-30",
-          "url": "https://www.nea.gov.cn/20261230/7812bf63eedb4eaeacfff1e4bd6009de/c.html"
+          "title": "福建能源监管办深化电力市场数字化监管应用",
+          "date": "2026-12-31",
+          "url": "https://www.nea.gov.cn/20261231/55044643b36c49549ed112cdc24da464/c.html"
         },
         {
-          "title": "一图读懂 国家能源局关于进一步推动抽水蓄能高质量发展的指导意见",
-          "date": "2026-12-30",
-          "url": "https://www.nea.gov.cn/20261230/dcb7fc5f293041aaae1a8a913746b12b/c.html"
-        },
-        {
-          "title": "山西能源监管办深化“人工智能+”电力市场监管",
-          "date": "2026-12-29",
-          "url": "https://www.nea.gov.cn/20261229/3adeec10fbee4ffbb07bcabae3c5fde1/c.html"
+          "title": "河南能源监管办组织召开新能源送出工程回购工作推进会",
+          "date": "2026-12-31",
+          "url": "https://www.nea.gov.cn/20261231/f4aa2ac87c914b0b99a2e6315a64cc0c/c.html"
         },
         {
           "title": "如何理解《可再生能源绿色电力证书管理实施细则（试行）》（国能发资质规〔2025〕107 号）中规定绿证交易价格大于0元？采购绿证后，代理环节无偿分配给用户的模式，是否属于绿证交易行为？",
@@ -765,11 +760,11 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_b4ae3efbfd3f4ffcb1bb211fa7bdb92d.json",
-          "bytes": 12744
+          "bytes": 12676
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_40d365c13659452aa06cdb7268d6192e.json",
-          "bytes": 1090453
+          "bytes": 1090175
         }
       ],
       "stopReason": "json-feed-end",
@@ -1734,15 +1729,15 @@
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_e5cd0ac514b8416db9d472a1d5f8989c.json",
-          "bytes": 14075
+          "bytes": 13903
         },
         {
           "url": "https://www.nea.gov.cn/policy/ds_6db2ed2a0ae946d882bcc769494c99be.json",
-          "bytes": 739245
+          "bytes": 737985
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 704,
+      "listed": 703,
       "selected": 67,
       "listErrors": [],
       "failures": [],
@@ -2526,11 +2521,11 @@
         },
         {
           "url": "https://www.gov.cn/zhengce/zuixin/ZUIXINZHENGCE.json",
-          "bytes": 271131
+          "bytes": 271565
         }
       ],
       "stopReason": "json-feed-end",
-      "listed": 1128,
+      "listed": 1130,
       "selected": 2,
       "listErrors": [],
       "failures": [],
@@ -2552,19 +2547,19 @@
       "pages": [
         {
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/",
-          "bytes": 19398
+          "bytes": 19502
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/index_1.html",
-          "bytes": 19303
+          "bytes": 19306
         },
         {
           "url": "https://sdb.nea.gov.cn/dtyw/tzgg/index_2.html",
-          "bytes": 19262
+          "bytes": 19329
         }
       ],
       "stopReason": "page-limit",
-      "listed": 42,
+      "listed": 41,
       "selected": 12,
       "listErrors": [],
       "failures": [],
@@ -2716,8 +2711,38 @@
     },
     {
       "sourceId": "sd-nyj-notices",
-      "error": "fetch failed",
-      "pages": []
+      "pages": [
+        {
+          "url": "http://nyj.shandong.gov.cn/col/col59960/index.html",
+          "bytes": 23444
+        },
+        {
+          "url": "http://nyj.shandong.gov.cn/module/web/jpage/dataproxy.jsp?page=1&webid=355&path=http://nyj.shandong.gov.cn/&columnid=59960&unitid=745545&webname=%25E5%25B1%25B1%25E4%25B8%259C%25E7%259C%2581%25E8%2583%25BD%25E6%25BA%2590%25E5%25B1%2580&permissiontype=0",
+          "bytes": 49
+        }
+      ],
+      "stopReason": "unparsed-page",
+      "listed": 45,
+      "selected": 3,
+      "listErrors": [],
+      "failures": [],
+      "entries": [
+        {
+          "title": "关于做好2027年全省电力市场建设有关工作的通知",
+          "date": "2026-12-10",
+          "url": "http://nyj.shandong.gov.cn/art/2026/12/10/art_59960_10315175.html"
+        },
+        {
+          "title": "关于公开征求《山东省能源行政处罚裁量基准（征求意见稿）》意见的通知",
+          "date": "2026-07-27",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/27/art_59960_10312755.html"
+        },
+        {
+          "title": "关于做好2026年下半年全省电力市场建设有关工作的通知",
+          "date": "2026-06-11",
+          "url": "http://nyj.shandong.gov.cn/art/2026/6/11/art_59960_10312276.html"
+        }
+      ]
     },
     {
       "sourceId": "sd-nyj-interpretation",
@@ -2929,14 +2954,14 @@
           "url": "http://nyj.shandong.gov.cn/art/2026/8/31/art_100396_10313215.html"
         },
         {
-          "title": "政策解读：《山东省新能源领域场景建设实施方案》",
-          "date": "2026-07-20",
-          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
-        },
-        {
           "title": "山东省能源局关于印发《山东省新能源领域场景建设实施方案》的通知",
           "date": "2026-07-20",
           "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100393_10312676.html"
+        },
+        {
+          "title": "政策解读：《山东省新能源领域场景建设实施方案》",
+          "date": "2026-07-20",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
         },
         {
           "title": "一图读懂：《关于加强和规范绿电直连发展的通知》",

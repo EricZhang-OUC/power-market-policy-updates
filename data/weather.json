@@ -1,7 +1,7 @@
 {
   "secondaryHistoryStart": "2026-01-01",
   "historyStart": "2026-01-01",
-  "updatedAt": "2026-12-31T04:32:42.209Z",
+  "updatedAt": "2026-12-31T12:53:17.377Z",
   "sources": [
     {
       "id": "sd-climate",
@@ -13,7 +13,7 @@
       "entryLabel": "入口待核实，暂不展示；尚不能确认是否停发",
       "parser": "paused",
       "status": "paused",
-      "checkedAt": "2026-12-31T04:32:24.504Z",
+      "checkedAt": "2026-12-31T12:53:00.252Z",
       "message": "入口待核实，暂不展示；尚不能确认是否停发"
     },
     {
@@ -25,7 +25,7 @@
       "discoveryUrl": "https://sd.weather.com.cn/",
       "parser": "sd",
       "status": "error",
-      "checkedAt": "2026-12-31T04:32:24.504Z",
+      "checkedAt": "2026-12-31T12:53:00.252Z",
       "lastSuccessAt": "2026-10-28T00:52:02.731Z",
       "error": "fetch failed"
     },
@@ -37,7 +37,7 @@
       "url": "http://58.59.29.50:15039/web/product/mrqx.html",
       "parser": "link",
       "status": "link-only",
-      "checkedAt": "2026-12-31T04:32:35.030Z",
+      "checkedAt": "2026-12-31T12:53:10.773Z",
       "message": "每日气象官方原文入口，PDF请在原页面查看"
     },
     {
@@ -48,8 +48,8 @@
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
       "parser": "nmc",
       "status": "ok",
-      "checkedAt": "2026-12-31T04:32:35.030Z",
-      "lastSuccessAt": "2026-12-31T04:32:35.030Z",
+      "checkedAt": "2026-12-31T12:53:10.773Z",
+      "lastSuccessAt": "2026-12-31T12:53:10.773Z",
       "recordCount": 1
     },
     {
@@ -60,8 +60,8 @@
       "url": "https://www.nmc.cn/publish/bulletin/mid-range.htm",
       "parser": "nmc",
       "status": "ok",
-      "checkedAt": "2026-12-31T04:32:37.631Z",
-      "lastSuccessAt": "2026-12-31T04:32:37.631Z",
+      "checkedAt": "2026-12-31T12:53:13.007Z",
+      "lastSuccessAt": "2026-12-31T12:53:13.007Z",
       "recordCount": 1
     },
     {
@@ -72,8 +72,8 @@
       "url": "https://www.nmc.cn/publish/country/warning/index.html",
       "parser": "nmc",
       "status": "ok",
-      "checkedAt": "2026-12-31T04:32:40.728Z",
-      "lastSuccessAt": "2026-12-31T04:32:40.728Z",
+      "checkedAt": "2026-12-31T12:53:16.140Z",
+      "lastSuccessAt": "2026-12-31T12:53:16.140Z",
       "recordCount": 1
     },
     {
@@ -84,12 +84,44 @@
       "url": "https://www.ncc-cma.net/channel/index/wid/154",
       "parser": "ncc",
       "status": "ok",
-      "checkedAt": "2026-12-31T04:32:41.238Z",
-      "lastSuccessAt": "2026-12-31T04:32:41.238Z",
+      "checkedAt": "2026-12-31T12:53:16.581Z",
+      "lastSuccessAt": "2026-12-31T12:53:16.581Z",
       "recordCount": 20
     }
   ],
   "rows": [
+    {
+      "id": "96a36dd544061478",
+      "sourceId": "nmc-forecast",
+      "region": "全国",
+      "category": "天气预报",
+      "agency": "中央气象台",
+      "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
+      "title": "天气公报",
+      "publishedAt": "2026-12-31T18:00:00+08:00",
+      "validFrom": null,
+      "validTo": null,
+      "periodLabel": "适用时段及解除情况见官方原文",
+      "rolling": true,
+      "date": "2026-12-31",
+      "checkedAt": "2026-12-31T12:53:10.773Z"
+    },
+    {
+      "id": "d2e6f52bd93d4b67",
+      "sourceId": "nmc-warning",
+      "region": "全国",
+      "category": "气象预警",
+      "agency": "中央气象台",
+      "url": "https://www.nmc.cn/publish/country/warning/index.html",
+      "title": "寒潮预警",
+      "publishedAt": "2026-12-31T18:00:00+08:00",
+      "validFrom": null,
+      "validTo": null,
+      "periodLabel": "适用时段及解除情况见官方原文",
+      "rolling": true,
+      "date": "2026-12-31",
+      "checkedAt": "2026-12-31T12:53:16.140Z"
+    },
     {
       "id": "ba8728f1932a22c8",
       "sourceId": "nmc-mid",
@@ -104,7 +136,7 @@
       "periodLabel": "适用时段及解除情况见官方原文",
       "rolling": true,
       "date": "2026-12-31",
-      "checkedAt": "2026-12-31T04:32:37.631Z"
+      "checkedAt": "2026-12-31T12:53:13.007Z"
     },
     {
       "id": "7306108ee11cd363",
@@ -248,7 +280,7 @@
       "periodLabel": "2027年1月",
       "rolling": false,
       "date": "2026-12-30",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "6a52e8f9c5ff4e27",
@@ -376,7 +408,7 @@
       "periodLabel": "2027年1月11日至26日",
       "rolling": false,
       "date": "2026-12-28",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "d5347af6a567654c",
@@ -920,7 +952,7 @@
       "periodLabel": "2027年1月4日至19日",
       "rolling": false,
       "date": "2026-12-21",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "4dd39047b6a5c183",
@@ -1352,7 +1384,7 @@
       "periodLabel": "2027年1月",
       "rolling": false,
       "date": "2026-12-15",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "ad6f68c276a69094",
@@ -1416,7 +1448,7 @@
       "periodLabel": "2026年12月28日至2027年1月12日",
       "rolling": false,
       "date": "2026-12-14",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "4a5406bdf7538f6d",
@@ -1768,7 +1800,7 @@
       "periodLabel": "2026年12月21日至2027年1月5日",
       "rolling": false,
       "date": "2026-12-07",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "661842722c334b8d",
@@ -2008,7 +2040,7 @@
       "periodLabel": "2026年12月",
       "rolling": false,
       "date": "2026-12-04",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "6b84c229db816953",
@@ -2184,7 +2216,7 @@
       "periodLabel": "2026年12月14日至29日",
       "rolling": false,
       "date": "2026-11-30",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "3b03ded8bc43e83d",
@@ -2664,7 +2696,7 @@
       "periodLabel": "2026年12月7日至22日",
       "rolling": false,
       "date": "2026-11-23",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "3e269cf6db2342f4",
@@ -3144,7 +3176,7 @@
       "periodLabel": "2026年11月30日至12月15日",
       "rolling": false,
       "date": "2026-11-16",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "4fbe7152e3b081d8",
@@ -3240,7 +3272,7 @@
       "periodLabel": "2026年12月",
       "rolling": false,
       "date": "2026-11-15",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "e81730dbacb85944",
@@ -3720,7 +3752,7 @@
       "periodLabel": "2026年11月23日至12月8日",
       "rolling": false,
       "date": "2026-11-09",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "f29b74c7d130c85c",
@@ -3976,7 +4008,7 @@
       "periodLabel": "适用时段见官方原文",
       "rolling": false,
       "date": "2026-11-06",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "a523b2d9435ab882",
@@ -4280,7 +4312,7 @@
       "periodLabel": "2026年11月16日至12月1日",
       "rolling": false,
       "date": "2026-11-02",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "2d3c7554be415766",
@@ -4536,7 +4568,7 @@
       "periodLabel": "2026年11月",
       "rolling": false,
       "date": "2026-10-30",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "8f00c38d38b0e6b0",
@@ -4872,7 +4904,7 @@
       "periodLabel": "2026年11月9日至11月24日",
       "rolling": false,
       "date": "2026-10-26",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "a8e1163bdab91161",
@@ -5192,7 +5224,7 @@
       "periodLabel": "2026年11月2日至11月17日",
       "rolling": false,
       "date": "2026-10-19",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "7fff662ea13b6b84",
@@ -5208,7 +5240,7 @@
       "periodLabel": "2026年11月",
       "rolling": false,
       "date": "2026-10-16",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "b3abcd3e07f8f650",
@@ -5224,7 +5256,7 @@
       "periodLabel": "2026年10月26日至11月10日",
       "rolling": false,
       "date": "2026-10-12",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "5d983173f40280eb",
@@ -5240,7 +5272,7 @@
       "periodLabel": "2026年10月19日至11月3日",
       "rolling": false,
       "date": "2026-10-05",
-      "checkedAt": "2026-12-31T04:32:41.238Z"
+      "checkedAt": "2026-12-31T12:53:16.581Z"
     },
     {
       "id": "e78b4ebcb0b838bf",
