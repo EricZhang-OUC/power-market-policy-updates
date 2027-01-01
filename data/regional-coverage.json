@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T13:26:44.965Z",
+  "checkedAt": "2027-01-01T21:38:54.640Z",
   "since": "2026-01-01",
   "note": "已配置官方栏目采集记录，不代表覆盖所有省区及每个部门",
   "sources": [
@@ -187,16 +187,17 @@
         {
           "url": "https://gsb.nea.gov.cn/dtyw/jgdt/index_1.html",
           "bytes": 19801
-        },
-        {
-          "url": "https://gsb.nea.gov.cn/dtyw/jgdt/index_2.html",
-          "bytes": 19867
         }
       ],
-      "listed": 45,
-      "selected": 1,
+      "listed": 30,
+      "selected": 0,
       "failures": [],
-      "listErrors": []
+      "listErrors": [
+        {
+          "url": "https://gsb.nea.gov.cn/dtyw/jgdt/index_2.html",
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
     },
     {
       "sourceId": "gsb-1",
@@ -1394,11 +1395,11 @@
     },
     {
       "sourceId": "sx-nyj-notices",
-      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
     },
     {
       "sourceId": "sx-nyj-interpretation",
-      "error": "Connect Timeout Error (attempted addresses: 1.71.182.103:443, 2409:8c0c:310:2500:1000::b:443, 183.201.253.167:443, timeout: 10000ms)"
+      "error": "Connect Timeout Error (attempted addresses: 183.201.253.167:443, 2409:8c0c:310:2500:1000::b:443, 1.71.182.103:443, timeout: 10000ms)"
     },
     {
       "sourceId": "sx-nyj-consultation",
