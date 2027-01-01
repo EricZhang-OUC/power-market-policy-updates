@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T21:14:29.523Z",
+  "checkedAt": "2027-01-01T04:48:59.382Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -20,17 +20,17 @@
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlscjbgz",
           "title": "国家发展改革委关于向社会公开征求《电力零售市场基本规则（试行）》（公开征求意见稿）意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlxhsc",
           "title": "国家发展改革委关于向社会公开征求《电力现货市场基本规则（公开征求意见稿）》意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlscfxfkglbf",
           "title": "国家发展改革委关于向社会公开征求《电力市场风险防控管理办法（公开征求意见稿）》意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         }
       ],
       "entries": [
@@ -490,47 +490,47 @@
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlscjbgz",
           "title": "国家发展改革委关于向社会公开征求《电力零售市场基本规则（试行）》（公开征求意见稿）意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlxhsc",
           "title": "国家发展改革委关于向社会公开征求《电力现货市场基本规则（公开征求意见稿）》意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlscfxfkglbf",
           "title": "国家发展改革委关于向社会公开征求《电力市场风险防控管理办法（公开征求意见稿）》意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/sdgsglbf",
           "title": "国家发展改革委关于向社会公开征求《售电公司管理办法（公开征求意见稿）》意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dwgpkfjgbf",
           "title": "国家发展改革委关于向社会公开征求《电网公平开放监管办法》（公开征求意见稿）意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/nybgglbf",
           "title": "关于向社会公开征求《能源保供中长期合同管理办法（试行）（公开征求意见稿）》意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/sddjqzyj",
           "title": "国家发展改革委关于《输配电定价成本监审办法（修订征求意见稿）》《省级电网输配电价定价办法（修订征求意见稿）》《区域电网输电价格定价办法（修订征求意见稿）》《跨省跨区专项工程输电价格定价办法（修订征求意见稿）》公开征求意见的公告",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlzcqscjbgz",
           "title": "关于《电力中长期市场基本规则（征求意见稿）》公开征求意见的通知",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         },
         {
           "url": "https://yyglxxbsgw.ndrc.gov.cn/sa.html#/dlscjljsjbgz",
           "title": "关于《电力市场计量结算基本规则（征求意见稿）》公开征求意见的通知",
-          "error": "fetch failed"
+          "error": "HTTP 403"
         }
       ],
       "entries": [
@@ -2954,14 +2954,14 @@
           "url": "http://nyj.shandong.gov.cn/art/2026/8/31/art_100396_10313215.html"
         },
         {
-          "title": "政策解读：《山东省新能源领域场景建设实施方案》",
-          "date": "2026-07-20",
-          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
-        },
-        {
           "title": "山东省能源局关于印发《山东省新能源领域场景建设实施方案》的通知",
           "date": "2026-07-20",
           "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100393_10312676.html"
+        },
+        {
+          "title": "政策解读：《山东省新能源领域场景建设实施方案》",
+          "date": "2026-07-20",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
         },
         {
           "title": "一图读懂：《关于加强和规范绿电直连发展的通知》",
