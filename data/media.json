@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:38:58.126Z",
+  "updatedAt": "2027-01-02T04:19:15.972Z",
   "historyStart": "2026-01-01",
   "accounts": [
     {
@@ -17,8 +17,8 @@
       "url": "https://shoudian.bjx.com.cn/",
       "kind": "bjx",
       "status": "ok",
-      "checkedAt": "2027-01-01T21:38:54.785Z",
-      "lastSuccessAt": "2027-01-01T21:38:54.785Z",
+      "checkedAt": "2027-01-02T04:19:13.187Z",
+      "lastSuccessAt": "2027-01-02T04:19:13.187Z",
       "recordCount": 75,
       "detailErrors": 0
     },
@@ -34,9 +34,9 @@
         "https://news.bjx.com.cn/rankinglist/dianli/"
       ],
       "status": "ok",
-      "checkedAt": "2027-01-01T21:38:55.915Z",
-      "lastSuccessAt": "2027-01-01T21:38:55.915Z",
-      "recordCount": 14,
+      "checkedAt": "2027-01-02T04:19:14.648Z",
+      "lastSuccessAt": "2027-01-02T04:19:14.648Z",
+      "recordCount": 13,
       "detailErrors": 0
     }
   ],
@@ -54,7 +54,7 @@
       "id": "58017526c8b5f13d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "陕西电力市场售电公司管理细则公开征求意见：售电公司不得与同一企业法人注册的其他身份主体签订合同",
@@ -69,7 +69,7 @@
       "id": "3dc676795677176c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "华东电网2027年省间年度绿电交易购入电量创新高",
@@ -84,7 +84,7 @@
       "id": "92ae86a632b2b0b5",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "西藏自治区电力中长期市场实施细则：年度、月度和月内交易应定期开市 可探索连续开市",
@@ -99,7 +99,7 @@
       "id": "8a3412178ffdf1cd",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "上海市气电价格联动调整有关事项：天然气调峰发电机组的电量电价调整为每千瓦时0.6729元",
@@ -114,7 +114,7 @@
       "id": "ce365635c181afa0",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "四川能源监管办约谈相关发电企业进一步规范电力市场秩序",
@@ -129,7 +129,7 @@
       "id": "864350d510218c8a",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "新疆首个绿电直连项目成功并网",
@@ -144,7 +144,7 @@
       "id": "9567b35fc499bb1b",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "再获突破丨中山综能虚拟电厂正式参与南方区域首批负荷类虚拟电厂现货交易试点",
@@ -159,7 +159,7 @@
       "id": "75cdd3dee57ead9d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T04:35:47.632Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "新型储能装机超3GW！上海新型电力系统十五五规划印发！",
@@ -174,7 +174,7 @@
       "id": "95dfa720f7a825b5",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T04:35:49.247Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "明星电力2027年行动方案：培育第二曲线，布局多场景用户侧储能和光储充项目",
@@ -219,7 +219,7 @@
       "id": "20443650bed010e9",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T04:35:49.247Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "国家能源局召开落实新型电力系统建设“十五五”规划华东区域工作协调会",
@@ -249,7 +249,7 @@
       "id": "644cafb1466066aa",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T04:35:49.247Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "11-12月现货高价观察：25个价区均价同比上涨",
@@ -264,7 +264,7 @@
       "id": "c59b30939a0f35b5",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T12:56:26.365Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "上海市首个绿电直连项目正式落地",
@@ -279,7 +279,7 @@
       "id": "40fa6c238dd33981",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-31T12:56:26.365Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "风电4.5GW！云南省2026年第二批新能源项目开发建设方案发布",
@@ -294,7 +294,7 @@
       "id": "b51b7672a4d1b424",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "电建能源更新IPO招股书：2026年上半年营收52亿，储能占比1.35%！",
@@ -309,7 +309,7 @@
       "id": "0d55fd3b7f232d94",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "【重磅嘉宾】及安盾消防张俊峰确认出席2027年中国储能技术创新应用研讨会丨南京·1月12-13日",
@@ -324,7 +324,7 @@
       "id": "48bcecef9c4de9ed",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "储能系统故障白皮书：150起、故障率下降98%！存量改造成重点！",
@@ -339,7 +339,7 @@
       "id": "52de83f8d1c49bdf",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "【重磅嘉宾】许昌电科储能耿继伟确认出席2027年中国储能技术创新应用研讨会丨南京·1月12-13日",
@@ -354,7 +354,7 @@
       "id": "a098e4a6506b1bba",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "江苏独立储能容量电价：按2小时折算！82.5或165元/kW·年",
@@ -369,7 +369,7 @@
       "id": "63ae16b658c14d53",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "【重磅嘉宾】星星充电尚德华确认出席2027年中国储能技术创新应用研讨会丨南京·1月12-13日",
@@ -384,7 +384,7 @@
       "id": "bd2ca1bcc523a76c",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "30秒整站黑启动！2毫秒响应故障穿越！额济纳储能电站一次通过双重考验！",
@@ -399,7 +399,7 @@
       "id": "04977f952cb38d7f",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2026-12-31T12:56:27.917Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "54亿元收购合资电池工厂！三星SDI加码北美磷酸铁锂储能产能！",
@@ -414,7 +414,7 @@
       "id": "346c724c94c758a5",
       "sourceId": "bjx-ranking",
       "firstSeenAt": "2027-01-01T21:38:55.915Z",
-      "lastCheckedAt": "2027-01-01T21:38:55.915Z"
+      "lastCheckedAt": "2027-01-02T04:19:14.648Z"
     },
     {
       "title": "福建电力现货市场交易实施细则（2027年修订版）：现货市场申报与出清价格范围暂取0-1000元/兆瓦时",
@@ -474,7 +474,7 @@
       "id": "decaa58778be50e1",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "环比最高涨幅17.97%！2027年1月电网企业代理购电价格公布！",
@@ -489,7 +489,7 @@
       "id": "0571817111fe58b4",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "深度 | 2027年新能源机制电价竞价盘点：如何平衡市场竞争与收益保障？",
@@ -504,7 +504,7 @@
       "id": "127b0bf82d63e0cc",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "内蒙古电力交易公司达成平台首笔跨国绿证交易",
@@ -519,7 +519,7 @@
       "id": "f5710f36a6f1ca77",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "2026年11月江苏电力零售市场售后服务处理情况通报",
@@ -534,7 +534,7 @@
       "id": "aaa7afc2a69357f3",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "把“市场”写进法律：《电力法》三十年首次大修",
@@ -549,7 +549,7 @@
       "id": "6a27ddd380aaca53",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "江苏、江西电力现货市场转入正式运行",
@@ -564,7 +564,7 @@
       "id": "62f9e5d63c333a6c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T04:24:30.196Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "2027年以旧换新政策落地！新购、置换新能源乘用车补贴6%、8%！！",
@@ -669,7 +669,7 @@
       "id": "34fb31c221f01b7a",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T12:34:18.164Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "福建省电力调频辅助服务市场交易实施细则（2026年修订版）：优化调频容量需求计算方式",
@@ -684,7 +684,7 @@
       "id": "bb3aacea9865de50",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T12:34:18.164Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "陕西电力市场异常行为监测与处置工作实施细则 （试行）发布",
@@ -699,7 +699,7 @@
       "id": "22c60c318b830835",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-30T12:34:18.164Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "国家能源局发布11月全国可再生能源绿色电力证书核发及交易数据",
@@ -819,7 +819,7 @@
       "id": "159f07699a2ce50c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "吉林2027机制电价竞价结果：光伏0.32659元/度、风电0.3266元/度",
@@ -864,7 +864,7 @@
       "id": "e2d29ab6aab2e036",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "陕西公示：1家虚拟电厂注册信息",
@@ -879,7 +879,7 @@
       "id": "17bf5f11e96d42f5",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "山西2026年度售电公司信用评价结果公示：20家售电公司获AAA级",
@@ -894,7 +894,7 @@
       "id": "d6be87ac0a8a0d59",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "2026年11月上海电网应急备用煤电机组容量电费相关结果公示",
@@ -909,7 +909,7 @@
       "id": "f4aa5025d6856c0d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "煤电中长期与新能源消纳",
@@ -924,7 +924,7 @@
       "id": "234845af69ec77fc",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "区域价差收窄 省际表现分化——寒潮雨雪期间中东部现货电价观察",
@@ -939,7 +939,7 @@
       "id": "92a59160cfc49543",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "整村汇流直供园区！天合富家参与落地江苏首个“村园融合+绿电直供”项目",
@@ -954,7 +954,7 @@
       "id": "628161a652f846c9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-29T13:20:16.528Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "风光均0.3588元/度！江苏2027机制电价竞价结果公布",
@@ -1134,7 +1134,7 @@
       "id": "971d01308d55ab1a",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-28T04:06:11.683Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "蒙东电力市场中长期交易实施细则（2027年版）：对直接参与市场交易的经营主体不再人为规定分时电价水平和时段",
@@ -1419,7 +1419,7 @@
       "id": "0d43eadc8ee8d5e6",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-28T13:55:45.942Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "600～800台风机！内蒙古6GW绿电直连项目风机集采",
@@ -1869,7 +1869,7 @@
       "id": "ad0146ee1e48c35b",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-25T12:00:22.840Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "专家解读丨电力法修订的主要内容与制度创新",
@@ -2094,7 +2094,7 @@
       "id": "65b765768c5eaad0",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-24T04:22:49.816Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "西藏与上海达成多年期绿电交易 2027年绿电交易电量8400万千瓦时",
@@ -2109,7 +2109,7 @@
       "id": "8605cecc856ae9b2",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-24T04:22:49.816Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "浙江省新型电力系统建设“十五五”规划：缩小电网代理购电规模 2030年市场化交易电量占比保持在70%左右",
@@ -2124,7 +2124,7 @@
       "id": "00b5d9d8ccc07b72",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-24T04:22:49.816Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "新电力法利好哪些市场主体",
@@ -2214,7 +2214,7 @@
       "id": "0005ee61a8d950c9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-24T04:22:49.816Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "二十年电改成果入法 筑牢统一电力市场法治根基",
@@ -2394,7 +2394,7 @@
       "id": "ec1fc8664b0a0d98",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-24T12:08:30.037Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "海南电力市场2027年保底售电公司名单公布",
@@ -2484,7 +2484,7 @@
       "id": "06438ad0387bc113",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-23T04:16:38.913Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "福建省电力中长期市场交易实施细则（2026年第四次修订版）发布",
@@ -2709,7 +2709,7 @@
       "id": "d452a213214b94c3",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-23T04:16:38.913Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "两部委：统筹算力绿电需求和新能源消纳需要，攻关柔性负荷调度、绿电直连等技术标准",
@@ -2904,7 +2904,7 @@
       "id": "aa55ada8e8c44d02",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-22T05:04:10.314Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "海南电力市场零售合同线上签订常见问题解答",
@@ -3414,7 +3414,7 @@
       "id": "37b1f726b6fb9ac9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-22T12:30:20.158Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "790Ah再落一子：农安景驰400MWh储能电站并网投运",
@@ -3474,7 +3474,7 @@
       "id": "f5fe7abc1d000974",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T03:24:12.157Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "广西电力中长期市场实施细则（2026年V3.0版）：现阶段交易限额按月形成",
@@ -3564,7 +3564,7 @@
       "id": "6835b959fa29a959",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T03:24:12.157Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "绿电考核再扩围：841 号文之下 绿电直连的春天来了吗？",
@@ -3669,7 +3669,7 @@
       "id": "a72007a0e44d2b2c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T03:24:12.157Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "云南｜电价政策知多少？单一制工商业用户看这里",
@@ -3909,7 +3909,7 @@
       "id": "ac6c4be76da3e2c7",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T12:37:07.913Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "海南电力市场保底售电实施方案（2026年V1.1版）发布",
@@ -3999,7 +3999,7 @@
       "id": "658ba46ac81ddde8",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T12:37:07.913Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "安徽电力市场零售交易指南（2027年版）：固定价格套餐电量占比不超过30%",
@@ -4089,7 +4089,7 @@
       "id": "652ccc66acf6ce5b",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T12:37:07.913Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "海南开展2027年度增量新能源项目机制电价竞价：电量参考总规模7.7亿千瓦时",
@@ -4104,7 +4104,7 @@
       "id": "d495a7c33ce23624",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-21T12:37:07.913Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "4×660MW煤电项目主体工程开工",
@@ -4194,7 +4194,7 @@
       "id": "8152f8380eff7300",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-18T03:27:59.240Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "电力交易进入高频交易时代 申报还靠“手搓”？",
@@ -4314,7 +4314,7 @@
       "id": "8608936c9a75d029",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-18T03:27:59.240Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "一图读懂｜2027年广西电力市场化交易要点",
@@ -4359,7 +4359,7 @@
       "id": "5f07b61b666fcf1f",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-18T03:27:59.240Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "一图读懂｜广西电力零售交易与合同签订",
@@ -4494,7 +4494,7 @@
       "id": "456062023b6312b4",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-18T11:00:27.022Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "山西2026年11月售电公司零售市场结算公告",
@@ -4614,7 +4614,7 @@
       "id": "555c19f149e9b8dd",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-17T04:05:57.568Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "陕西公告：3家售电公司将被强制退出电力市场",
@@ -4704,7 +4704,7 @@
       "id": "8dc5e7409380e7ef",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-17T04:05:57.568Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "强化政策规划市场技术协同 多措并举促进新能源高水平消纳",
@@ -4809,7 +4809,7 @@
       "id": "cd6c082722a0e5cb",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-17T11:28:28.046Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "0.817-0.896元/Wh！新疆生产建设兵团300MW/1.2GWh储能项目EPC开标",
@@ -4899,7 +4899,7 @@
       "id": "e818276e8cdd2579",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-16T07:21:40.806Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "广西电力市场交易合同管理办法（2026年V1.0版）发布",
@@ -5019,7 +5019,7 @@
       "id": "88e098eeebfab0ee",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-16T07:21:40.806Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "安徽省2027年电力市场化交易方案：同一投资主体控股无亏损售电公司，全年批、零各侧合计成交电量原则上均不超过180亿千瓦时",
@@ -5304,7 +5304,7 @@
       "id": "17a9eef79ae527f2",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-16T22:34:00.974Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "广西电力市场注册管理实施细则（2026年V2.0版）发布",
@@ -5439,7 +5439,7 @@
       "id": "e37d7ad56d6e5924",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-15T11:54:54.957Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "吉林省电力中长期市场实施细则（试行）补充规定发布",
@@ -5484,7 +5484,7 @@
       "id": "b79fd8a1bd6c5d5d",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-15T11:54:54.957Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "一图读懂 | 2027年海南电力市场化交易有关事项",
@@ -5514,7 +5514,7 @@
       "id": "9a16e4145b0d0a46",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-15T11:54:54.957Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "重庆：鼓励参与省市间或市内绿电交易 探索绿电直连",
@@ -5634,7 +5634,7 @@
       "id": "850b04b9fa78b902",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-15T11:54:54.957Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "山东已推进实施7个绿电直连项目 居沿海省份前列",
@@ -5664,7 +5664,7 @@
       "id": "7345592efe97dd26",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-15T11:54:54.957Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "河南能监办：优化电力中长期交易 积极稳妥推进现货市场转正",
@@ -6069,7 +6069,7 @@
       "id": "1fc6c7889e703ce0",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-14T05:31:19.518Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "多用户绿电直连的三道数字门槛",
@@ -6774,7 +6774,7 @@
       "id": "1a5d52fac2b02549",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-11T07:31:15.707Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "贵州省进一步支持贵阳贵安高质量发展的若干政策措施：有序推动绿电直连发展 支持贵安新区电力管廊建设",
@@ -7089,7 +7089,7 @@
       "id": "03e436295c02d7a0",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-10T05:29:39.264Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "售电公司管理办法正式印发：三条条款 改写 2027 年售电格局",
@@ -7539,7 +7539,7 @@
       "id": "55adaac492c2f011",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-09T08:50:52.963Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "江西省间电力中长期交易约束限额发布！",
@@ -9324,7 +9324,7 @@
       "id": "e8208f26736590b9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-12-02T12:54:43.826Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "盘点 | 2027年省级电力交易方案观察",
@@ -10134,7 +10134,7 @@
       "id": "f6b0f7bdf5984457",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "2026年12月电网代理购电价格解析",
@@ -10149,7 +10149,7 @@
       "id": "a99468b04a5ff46e",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "环比最高涨幅38.7%！2026年12月电网企业代理购电价格公布！",
@@ -10314,7 +10314,7 @@
       "id": "ff460d102e01a1af",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-30T05:26:28.438Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "广州电力交易中心印发《南方区域跨省区数年绿色电力交易工作方案》",
@@ -11709,7 +11709,7 @@
       "id": "ef83a7e142148cf1",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-26T23:31:32.409Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "湖南两个细则：明确构网型储能补偿！鼓励配建储能整体参与市场",
@@ -12294,7 +12294,7 @@
       "id": "3b55d8f43487f6d0",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-25T23:32:57.439Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "解读｜从“管主体”到“管运行” ——评我国首部电力零售市场基本规则",
@@ -13884,7 +13884,7 @@
       "id": "c167751abbbff4b9",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-18T05:22:51.461Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "河北南网电力零售市场实施细则（V4.1版）",
@@ -15249,7 +15249,7 @@
       "id": "44672deee1da066c",
       "sourceId": "bjx",
       "firstSeenAt": "2026-11-16T13:22:34.948Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "2027年福建省电力中长期市场交易方案公开征求意见",
@@ -19794,7 +19794,7 @@
       "id": "7c88d775afe3cbbe",
       "sourceId": "bjx",
       "firstSeenAt": "2026-10-30T11:13:45.615Z",
-      "lastCheckedAt": "2027-01-01T21:38:54.785Z"
+      "lastCheckedAt": "2027-01-02T04:19:13.187Z"
     },
     {
       "title": "云南能源监管办制定印发云南电力市场负面行为清单",
