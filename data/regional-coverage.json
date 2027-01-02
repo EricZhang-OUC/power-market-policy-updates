@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T11:59:59.130Z",
+  "checkedAt": "2027-01-02T19:54:40.999Z",
   "since": "2026-01-01",
   "note": "已配置官方栏目采集记录，不代表覆盖所有省区及每个部门",
   "sources": [
@@ -1351,19 +1351,46 @@
     },
     {
       "sourceId": "gd-drc-notices",
-      "error": "fetch failed"
+      "pages": [
+        {
+          "url": "https://drc.gd.gov.cn/ywtz/index.html",
+          "bytes": 54229
+        }
+      ],
+      "listed": 25,
+      "selected": 3,
+      "failures": [],
+      "listErrors": []
     },
     {
       "sourceId": "gd-drc-public",
-      "error": "fetch failed"
+      "error": "页面可读，但未解析到任何文件链接"
     },
     {
       "sourceId": "gd-drc-interpretation",
-      "error": "fetch failed"
+      "pages": [
+        {
+          "url": "https://drc.gd.gov.cn/zcjd5635/index.html",
+          "bytes": 52522
+        }
+      ],
+      "listed": 25,
+      "selected": 0,
+      "failures": [],
+      "listErrors": []
     },
     {
       "sourceId": "gd-nyj",
-      "error": "fetch failed"
+      "pages": [
+        {
+          "url": "https://drc.gd.gov.cn/snyj/index.html",
+          "bytes": 49113
+        }
+      ],
+      "listed": 27,
+      "selected": 0,
+      "failures": [],
+      "listErrors": []
     },
     {
       "sourceId": "sx-nyj-notices",
