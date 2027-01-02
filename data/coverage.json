@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T04:15:52.728Z",
+  "checkedAt": "2027-01-02T11:56:17.375Z",
   "historyStart": "2022-01-01",
   "mode": "incremental",
   "note": "只反映已配置栏目中按标题筛选的结果，不能证明全站无遗漏。",
@@ -650,7 +650,7 @@
       "pages": [
         {
           "url": "https://www.nea.gov.cn/",
-          "bytes": 109892
+          "bytes": 109937
         }
       ],
       "stopReason": "single-page",
@@ -2954,14 +2954,14 @@
           "url": "http://nyj.shandong.gov.cn/art/2026/8/31/art_100396_10313215.html"
         },
         {
-          "title": "山东省能源局关于印发《山东省新能源领域场景建设实施方案》的通知",
-          "date": "2026-07-20",
-          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100393_10312676.html"
-        },
-        {
           "title": "政策解读：《山东省新能源领域场景建设实施方案》",
           "date": "2026-07-20",
           "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100396_10312678.html"
+        },
+        {
+          "title": "山东省能源局关于印发《山东省新能源领域场景建设实施方案》的通知",
+          "date": "2026-07-20",
+          "url": "http://nyj.shandong.gov.cn/art/2026/7/20/art_100393_10312676.html"
         },
         {
           "title": "一图读懂：《关于加强和规范绿电直连发展的通知》",
